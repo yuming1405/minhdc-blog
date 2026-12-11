@@ -91,7 +91,7 @@ function renderCards() {
   $("#resultsHeading").textContent = activeCategory === "Tất cả" ? "Ghi chép trong thư viện" : activeCategory;
   $("#cards").innerHTML = matches.length ? matches.map((entry) => `
     <article class="card">
-      ${entry.image ? `<figure class="card-visual"><img src="${esc(entry.image)}" alt="${esc(entry.imageAlt || entry.title || "Ảnh minh họa")}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.card-visual').classList.add('image-failed');this.remove()"><figcaption>Ảnh minh họa</figcaption></figure>` : ""}
+      ${entry.image ? `<figure class="card-visual"><img src="${esc(entry.image)}" alt="${esc(entry.imageAlt || entry.title || "Ảnh")}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.card-visual').classList.add('image-failed');this.remove()"></figure>` : ""}
       <div class="card-content">
         <div class="card-top"><span class="category-pill">${esc(entry.category || "Ghi chép")}</span><span class="date-label">${esc(formatDate(entry.date || ""))}</span></div>
         <h3 class="name">${esc(entry.title || "Chưa có tiêu đề")}</h3>
