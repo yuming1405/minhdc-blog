@@ -87,12 +87,18 @@ function renderCards() {
   });
   $("#resultCount").textContent = `${matches.length} mục`;
   $("#resultsHeading").textContent = activeCategory === "Tất cả" ? "Ghi chép trong thư viện" : activeCategory;
-  $("#cards").innerHTML = matches.length ? matches.map((entry, index) => `
+  $("#cards").innerHTML = matches.length ? matches.map((entry) => `
     <article class="card">
-      <div class="card-top"><div class="identity"><div class="logo">${esc((entry.category || "G").slice(0,2))}</div><div><div class="name">${esc(entry.title || "Chưa có tiêu đề")}</div><div class="domain">${esc(entry.source || "Ghi chép cá nhân")}</div></div></div></div>
-      <p>${esc(entry.excerpt || "")}</p>
-      <div class="tags"><span class="tag">${esc(entry.category || "Chưa phân loại")}</span>${(entry.tags || []).slice(0,2).map((tag) => `<span class="tag">${esc(tag)}</span>`).join("")}</div>
-      <div class="card-bottom"><span class="date-label">${esc(formatDate(entry.date || ""))}</span><button class="detail-link" type="button" data-entry="${entries.indexOf(entry)}">Mở ghi chép ↗</button></div>
+      ${entry.image ? `<figure class="card-visual"><img src="${esc(entry.image)}" alt="${esc(entry.imageAlt || entry.title || "Ảnh minh họa")}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.card-visual').classList.add('image-failed');this.remove()"><figcaption>Ảnh minh họa</figcaption></figure>` : ""}
+      <div class="card-content">
+        <div class="card-top"><span class="category-pill">${esc(entry.category || "Ghi chép")}</span><span class="date-label">${esc(formatDate(entry.date || ""))}</span></div>
+        <h3 class="name">${esc(entry.title || "Chưa có tiêu đề")}</h3>
+        <div class="domain">${esc(entry.source || "Ghi chép cá nhân")}</div>
+        <p class="card-excerpt">${esc(entry.excerpt || "")}</p>
+        ${entry.coreValue ? `<div class="core-preview"><strong>Giá trị cốt lõi</strong><p>${esc(entry.coreValue)}</p></div>` : ""}
+        <div class="tags"><span class="tag">${esc(entry.category || "Chưa phân loại")}</span>${(entry.tags || []).slice(0,2).map((tag) => `<span class="tag">${esc(tag)}</span>`).join("")}</div>
+        <div class="card-bottom"><button class="detail-link" type="button" data-entry="${entries.indexOf(entry)}">Đọc nội dung ↗</button></div>
+      </div>
     </article>`).join("") : `<div class="empty"><div class="empty-icon">✳</div><b>${entries.length ? "Chưa tìm thấy ghi chép phù hợp" : "Thư viện đang chờ ghi chép đầu tiên"}</b><p>${entries.length ? "Thử từ khóa khác hoặc xóa bộ lọc chủ đề." : "Thêm một mục vào mảng entries trong site-data.js. Phần hướng dẫn có sẵn trong README."}</p><a href="README.md">Xem cách cập nhật ↗</a></div>`;
   document.querySelectorAll("[data-entry]").forEach((button) => button.addEventListener("click", () => openEntry(Number(button.dataset.entry))));
 }
@@ -102,7 +108,7 @@ function openEntry(index) {
   if (!entry) return;
   const section = (heading, value) => value ? `<section class="modal-section"><h3>${esc(heading)}</h3><p>${esc(value)}</p></section>` : "";
   const source = entry.sourceUrl ? `<a href="${esc(entry.sourceUrl)}" target="_blank" rel="noreferrer">${esc(entry.source || "Mở nguồn tham khảo")} ↗</a>` : esc(entry.source || "Nguồn chưa ghi");
-  $("#modal").innerHTML = `<div class="modal-head"><div class="modal-meta">${esc(entry.category || "Ghi chép")} · ${esc(formatDate(entry.date || ""))}</div><button class="modal-close" type="button" aria-label="Đóng">×</button></div><h2 id="modalTitle">${esc(entry.title || "Ghi chép")}</h2><p class="modal-source">Nguồn: ${source}</p>${section("Ý chính", entry.insight || entry.excerpt)}${section("Suy ngẫm của mình", entry.reflection)}${section("Cách áp dụng", entry.application)}${entry.tags?.length ? `<div class="modal-tags">${entry.tags.map((tag) => `<span class="tag">${esc(tag)}</span>`).join("")}</div>` : ""}`;
+  $("#modal").innerHTML = `<div class="modal-head"><div class="modal-meta">${esc(entry.category || "Ghi chép")} · ${esc(formatDate(entry.date || ""))}</div><button class="modal-close" type="button" aria-label="Đóng">×</button></div><h2 id="modalTitle">${esc(entry.title || "Ghi chép")}</h2><p class="modal-source">Nguồn: ${source}</p>${entry.image ? `<img class="modal-visual" src="${esc(entry.image)}" alt="${esc(entry.imageAlt || entry.title || "Ảnh minh họa")}" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ""}${section("Giá trị cốt lõi", entry.coreValue)}${section("Nội dung chính", entry.insight || entry.excerpt)}${section("Suy ngẫm của mình", entry.reflection)}${section("Cách áp dụng", entry.application)}${entry.tags?.length ? `<div class="modal-tags">${entry.tags.map((tag) => `<span class="tag">${esc(tag)}</span>`).join("")}</div>` : ""}`;
   $("#modalWrap").classList.add("open");
   $("#modal .modal-close").addEventListener("click", () => $("#modalWrap").classList.remove("open"));
 }
