@@ -1,7 +1,7 @@
 window.BLOG_DATA = {
   // Tên, phần giới thiệu và nội dung chân trang có thể sửa tại đây.
   site: {
-    name: "Góc Tri Thức",
+    name: "Góc tri thức - MINHTHAN",
     mark: "G",
     tagline: "Kho tri thức cá nhân",
     title: "Gom điều hay.\nNối thành hiểu biết.",
@@ -26,6 +26,9 @@ window.BLOG_DATA = {
   entries: [
     {
       title: "The Undercover Economist",
+      image: "https://product.hstatic.net/200000481913/product/z5334332782404_bbb4fe91e4e8e4a1988be901f1405e33_b0cf5997f1b64e14a2d7db0908d5d9d4_master.jpg",
+      imageAlt: "Ảnh bìa The Undercover Economist của Tim Harford",
+      coreValue: "Giá cả và lựa chọn hằng ngày phản ánh sự khan hiếm, thông tin và quyền thương lượng; hiểu các cơ chế đó giúp đọc thị trường sâu hơn.",
       category: "Sách",
       date: "2026-12-11",
       source: "Tim Harford — The Undercover Economist",
@@ -38,6 +41,9 @@ window.BLOG_DATA = {
     },
     {
       title: "Poor Economics",
+      image: "https://cdn2.penguin.com.au/covers/original/9781837312405.jpg",
+      imageAlt: "Ảnh bìa Poor Economics của Abhijit V. Banerjee và Esther Duflo",
+      coreValue: "Muốn giải quyết vấn đề kinh tế xã hội, hãy bắt đầu bằng dữ liệu thực địa và những ràng buộc cụ thể của con người, rồi kiểm nghiệm giải pháp.",
       category: "Sách",
       date: "2026-12-11",
       source: "Abhijit V. Banerjee và Esther Duflo — Poor Economics",
@@ -50,6 +56,9 @@ window.BLOG_DATA = {
     },
     {
       title: "Why Nations Fail",
+      image: "https://dynamic.indigoimages.ca/v1/books/books/0307719219/1.jpg",
+      imageAlt: "Ảnh bìa Why Nations Fail của Daron Acemoglu và James A. Robinson",
+      coreValue: "Thể chế định hình cách quyền lực và cơ hội được phân bổ; thể chế bao trùm có thể khuyến khích đổi mới và mở rộng thịnh vượng.",
       category: "Sách",
       date: "2026-12-11",
       source: "Daron Acemoglu và James A. Robinson — Why Nations Fail",
@@ -62,6 +71,9 @@ window.BLOG_DATA = {
     },
     {
       title: "Doughnut Economics",
+      image: "https://cdn.hstatic.net/products/200001055148/doughnut_economics_c04bfd2cd9834c5fa9ac2401d05225b8.jpg",
+      imageAlt: "Ảnh bìa Doughnut Economics của Kate Raworth",
+      coreValue: "Một nền kinh tế đáng hướng tới vừa bảo đảm nền tảng sống cho con người, vừa hoạt động trong giới hạn sinh thái.",
       category: "Sách",
       date: "2026-12-11",
       source: "Kate Raworth — Doughnut Economics",
@@ -74,6 +86,9 @@ window.BLOG_DATA = {
     },
     {
       title: "Good Economics for Hard Times",
+      image: "https://images-us.bookshop.org/ingram/9781541788947.jpg",
+      imageAlt: "Ảnh bìa Good Economics for Hard Times của Banerjee và Duflo",
+      coreValue: "Những quyết định chính sách tốt cần dựa trên bằng chứng và xem xét minh bạch cả lợi ích lẫn chi phí giữa các nhóm.",
       category: "Sách",
       date: "2026-12-11",
       source: "Abhijit V. Banerjee và Esther Duflo — Good Economics for Hard Times",
@@ -86,6 +101,9 @@ window.BLOG_DATA = {
     },
     {
       title: "The Innovators",
+      image: "https://image.ebooks.com/cover/1663563.jpg",
+      imageAlt: "Ảnh bìa The Innovators của Walter Isaacson",
+      coreValue: "Các đột phá công nghệ thường là thành quả tích lũy từ cộng tác giữa nhiều thế hệ và nhiều chuyên môn, không chỉ từ một cá nhân.",
       category: "Sách",
       date: "2026-12-11",
       source: "Walter Isaacson — The Innovators",
@@ -98,6 +116,9 @@ window.BLOG_DATA = {
     },
     {
       title: "Chip War",
+      image: "https://www.bookowlsbd.com/cdn/shop/files/chip-war-9781982172008-hr.jpg?v=1712333013",
+      imageAlt: "Ảnh bìa Chip War của Chris Miller",
+      coreValue: "Bán dẫn là nền tảng của kinh tế số và an ninh quốc gia; năng lực công nghệ phụ thuộc vào chuỗi cung ứng toàn cầu phức tạp.",
       category: "Sách",
       date: "2026-12-11",
       source: "Chris Miller — Chip War",
@@ -110,6 +131,9 @@ window.BLOG_DATA = {
     },
     {
       title: "Power and Progress",
+      image: "https://myonlinebookshop.pk/cdn/shop/files/IMG-20250604-WA0033_3000x.jpg?v=1749035393",
+      imageAlt: "Ảnh bìa Power and Progress của Daron Acemoglu và Simon Johnson",
+      coreValue: "Công nghệ không tự động mang lại thịnh vượng chung; thiết kế, quyền quyết định và cách phân chia lợi ích ảnh hưởng ai được hưởng tiến bộ.",
       category: "Sách",
       date: "2026-12-11",
       source: "Daron Acemoglu và Simon Johnson — Power and Progress",
@@ -122,6 +146,9 @@ window.BLOG_DATA = {
     },
     {
       title: "The Coming Wave",
+      image: "https://cdn.penguin.co.uk/dam-assets/books/9781529923834/9781529923834-jacket-large.jpg",
+      imageAlt: "Ảnh bìa The Coming Wave của Mustafa Suleyman và Michael Bhaskar",
+      coreValue: "Khi năng lực công nghệ phát triển và lan rộng nhanh, xã hội cần đồng thời mở rộng lợi ích và xây dựng cơ chế quản trị phù hợp.",
       category: "Sách",
       date: "2026-12-11",
       source: "Mustafa Suleyman và Michael Bhaskar — The Coming Wave",
@@ -134,6 +161,9 @@ window.BLOG_DATA = {
     },
     {
       title: "Co-Intelligence",
+      image: "https://cdn.penguin.co.uk/dam-assets/books/9780753561188/9780753561188-jacket-large.jpg",
+      imageAlt: "Ảnh bìa Co-Intelligence của Ethan Mollick",
+      coreValue: "AI hữu ích nhất khi được dùng như cộng sự để mở rộng khả năng làm việc, còn con người vẫn kiểm chứng và chịu trách nhiệm cho kết quả.",
       category: "Sách",
       date: "2026-12-11",
       source: "Ethan Mollick — Co-Intelligence: Living and Working with AI",
@@ -147,6 +177,9 @@ window.BLOG_DATA = {
     ,
     {
       "title": "New Orleans siết quy định với dự án trung tâm dữ liệu",
+      image: "https://images.axios.com/rY-yYwW6RodMiekLXRy0nS0WpsE=/0x0:1920x1080/1920x1080/2026/08/12/1786567421704.jpeg?w=1600",
+      imageAlt: "Ảnh minh họa máy chủ trung tâm dữ liệu của Axios",
+      coreValue: "Sự chấp nhận của cộng đồng và quy hoạch địa phương đang trở thành điều kiện quan trọng để triển khai trung tâm dữ liệu.",
       "category": "Công việc",
       "date": "2026-12-10",
       "source": "Axios — New Orleans proposed data center regulations to further tighten",
@@ -164,6 +197,9 @@ window.BLOG_DATA = {
     },
     {
       "title": "Nscale tạm dừng xây trung tâm dữ liệu phục vụ Anthropic",
+      image: "https://images.wsj.net/im-09800632?height=525&width=700",
+      imageAlt: "Cơ sở trung tâm dữ liệu Nscale được WSJ minh họa",
+      coreValue: "Cam kết nhu cầu lớn không loại bỏ rủi ro thực thi; tài chính dự án và khả năng giao compute đúng tiến độ là điểm cần theo dõi.",
       "category": "Công việc",
       "date": "2026-12-09",
       "source": "Bloomberg — Nscale Pauses Construction of a Major Data Center for Anthropic",
@@ -181,6 +217,9 @@ window.BLOG_DATA = {
     },
     {
       "title": "Samsung mua công ty công nghệ làm mát trung tâm dữ liệu",
+      image: "https://img3.yna.co.kr/etc/inner/EN/2025/11/06/AEN20251106001600320_02_i_P4.jpg",
+      imageAlt: "Samsung mở rộng sang giải pháp HVAC và làm mát cho trung tâm dữ liệu — Yonhap",
+      coreValue: "Mật độ tính toán AI kéo nhu cầu đầu tư vào hệ thống điều hòa và tản nhiệt chuyên dụng lên cao hơn.",
       "category": "Công việc",
       "date": "2026-12-09",
       "source": "Associated Press — Samsung Electronics to acquire data center cooling tech company Modexus for $14.5B",
@@ -198,6 +237,9 @@ window.BLOG_DATA = {
     },
     {
       "title": "Dự báo chi tiêu của các nhà cung cấp neocloud bị hạ mạnh",
+      image: "https://i.gzn.jp/img/2026/04/04/ai-data-center-delayed-canceled/bloomberg.png",
+      imageAlt: "Ảnh trung tâm dữ liệu AI trong bài viết về nút thắt xây dựng",
+      coreValue: "Dự báo đầu tư hạ tầng AI phải tính đến rủi ro vốn, cấp phép và xây dựng; nhu cầu dự kiến không đồng nghĩa công suất chắc chắn thành hình.",
       "category": "Công việc",
       "date": "2026-12-07",
       "source": "Bloomberg — Data Center Fears Spur 40% Cut to Neocloud Spending Outlook",
@@ -215,6 +257,9 @@ window.BLOG_DATA = {
     },
     {
       "title": "Koç mua cổ phần chi phối hãng làm mát Güntner",
+      image: "https://www.daikinapplied.uk/hubfs/chiller%20all-2.jpeg",
+      imageAlt: "Hệ thống chiller làm mát quy mô lớn tại trung tâm dữ liệu",
+      coreValue: "Làm mát và hiệu quả sử dụng nước đang trở thành phần chiến lược của hạ tầng trung tâm dữ liệu.",
       "category": "Công việc",
       "date": "2026-12-07",
       "source": "Bloomberg — Koc to Acquire Güntner in $1.8 Billion Data Center Cooling Bet",
@@ -232,6 +277,9 @@ window.BLOG_DATA = {
     },
     {
       "title": "AirTrunk dự kiến đầu tư khoảng 19 tỷ USD vào trung tâm dữ liệu tại Nhật",
+      image: "https://media.datacenterdynamics.com/media/images/AirTrunk_TOK1_Tokyo_East.2e16d0ba.fill-1200x630.jpg",
+      imageAlt: "Khu trung tâm dữ liệu AirTrunk tại Tokyo — Data Center Dynamics",
+      coreValue: "Colocation quy mô lớn đang mở rộng để đáp ứng nhu cầu compute, nhưng khả năng cấp điện và kết nối lưới sẽ quyết định tốc độ đưa công suất vào khai thác.",
       "category": "Công việc",
       "date": "2026-12-03",
       "source": "Bloomberg — AirTrunk Plans About $20 Billion for Japan Data Center Buildout",
@@ -249,6 +297,9 @@ window.BLOG_DATA = {
     },
     {
       "title": "Các nhà lập pháp Arkansas đề xuất trung tâm dữ liệu trả thêm chi phí điện",
+      image: "https://images.axios.com/wxk8dNqhB2miMG9w97PTB1Y86gA=/1920x1080/smart/2022/03/23/222228-1648074148355.jpg?w=1600",
+      imageAlt: "Minh họa cột điện và chi phí điện trong bài Axios",
+      coreValue: "Cách phân bổ chi phí xây mới và nâng cấp lưới điện có thể ảnh hưởng trực tiếp đến giá điện của hộ dân lẫn tính kinh tế của dự án.",
       "category": "Công việc",
       "date": "2026-12-04",
       "source": "Axios — Lawmakers float new data center power pay",
@@ -266,6 +317,9 @@ window.BLOG_DATA = {
     },
     {
       "title": "Nước trở thành tài nguyên chiến lược trong làn sóng AI",
+      image: "https://www.aria.kz/assets/img/app-dc.webp",
+      imageAlt: "Máy chủ và hệ thống làm mát chính xác trong trung tâm dữ liệu",
+      coreValue: "Nước là một ràng buộc tài nguyên song song với điện; công nghệ làm mát và lựa chọn địa điểm cần tính đến rủi ro khan hiếm.",
       "category": "Công việc",
       "date": "2026-12-02",
       "source": "Bloomberg — Water Has Become as Important as Oil in AI Boom, Veolia CEO Says",
@@ -283,6 +337,9 @@ window.BLOG_DATA = {
     },
     {
       "title": "Nhu cầu điện Malaysia có thể tăng hơn gấp đôi đến năm 2050",
+      image: "https://www.mkif.com/ko/assets/hanam-data-center/_jcr_content/root/colour_block_1890244/grid/slideshow/item_1597118052151/image.coreimg.jpeg/1751523787459/hanam-2.jpeg",
+      imageAlt: "Không gian bên trong trung tâm dữ liệu colocation tại Hàn Quốc",
+      coreValue: "Tăng trưởng trung tâm dữ liệu có thể tác động đến quy hoạch điện dài hạn và cơ chế thị trường dành cho khách hàng tiêu thụ lớn tại Đông Nam Á.",
       "category": "Công việc",
       "date": "2026-11-27",
       "source": "Bloomberg — Data Centers to Double Malaysian Electricity Demand by 2050",
@@ -300,6 +357,9 @@ window.BLOG_DATA = {
     },
     {
       "title": "Làn sóng trung tâm dữ liệu AI ở vùng Paris tạo sức ép năng lượng và môi trường",
+      image: "https://img.lemde.fr/2026/10/26/492/0/5906/2953/1280/640/75/0/6ab6791_upload-1-nd9ppye0yvpe-camillegharbi-le-monde-data-centers-marcoussis-7732.jpg",
+      imageAlt: "Trung tâm dữ liệu tại Marcoussis, Pháp — ảnh Camille Gharbi/Le Monde",
+      coreValue: "Mở rộng AI ở quy mô vùng đòi hỏi cân bằng năng lực lưới điện, quy hoạch đô thị và tác động môi trường.",
       "category": "Công việc",
       "date": "2026-12-01",
       "source": "Le Monde — Boom of AI data-centers in Paris region poses energy and environmental challenges",
