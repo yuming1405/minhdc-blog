@@ -395,8 +395,77 @@ window.BLOG_DATA = {
         "PUE"
       ]
     },
-,
-
+    {
+        "category": "Học tập",
+        "date": "2026-12-11",
+        "title": "Viettel Hòa Lạc 2 — Hồ sơ kỹ thuật thương mại Tier III",
+        "titleEn": "Viettel Hoa Lac 2 — Tier III Technical & Commercial Profile",
+        "image": "assets/hoc-tap/hoa-lac-2-tier-iii.svg",
+        "imageAlt": "Minh họa kiến trúc trung tâm dữ liệu Hòa Lạc 2 / Illustration of Hoa Lac 2 data center architecture",
+        "coreValue": "Hồ sơ mô tả một trung tâm dữ liệu quy mô lớn theo định hướng Tier III; độ sẵn sàng phụ thuộc vào dự phòng đồng bộ giữa nguồn điện, làm mát, kết nối và khả năng bảo trì.",
+        "coreValueEn": "The profile presents a large-scale Tier III data center. Availability depends on coordinated redundancy across power, cooling, connectivity, and maintainability.",
+        "excerpt": "Tài liệu giới thiệu quy mô thiết kế 30 MW, khoảng 2.400 rack, diện tích sàn 21.000 m², PUE mục tiêu không quá 1,6 và SLA khả dụng 99,982% theo hồ sơ.",
+        "excerptEn": "The document lists a 30 MW design, approximately 2,400 racks, 21,000 m² of floor area, target PUE of ≤1.6, and 99.982% availability SLA.",
+        "insight": "Các con số công suất và diện tích chỉ có ý nghĩa khi đọc cùng kiến trúc dự phòng, phân vùng tải và kế hoạch bảo trì. Tier III nhấn mạnh khả năng bảo trì đồng thời mà không dừng tải CNTT; cần đối chiếu phạm vi chứng nhận và thiết kế thực tế khi đánh giá.",
+        "insightEn": "Capacity and floor-area figures matter only alongside redundancy architecture, load zoning, and maintenance planning. Tier III emphasizes concurrent maintainability without shutting down IT load; certification scope and as-built design should be checked during evaluation.",
+        "application": "Khi đọc hồ sơ một cơ sở khác, hãy lập bảng đối chiếu công suất CNTT, tổng công suất, PUE, số rack, SLA, kiến trúc điện/làm mát và phạm vi chứng nhận.",
+        "applicationEn": "For another facility profile, compare IT capacity, total power, PUE, rack count, SLA, power/cooling architecture, and certification scope in one table.",
+        "source": "Hồ sơ kỹ thuật thương mại Viettel Hòa Lạc 2 (PDF)",
+        "sourceUrl": "assets/hoc-tap/TTDL%20Viettel%20H%C3%B2a%20L%E1%BA%A1c%202%20-%20H%E1%BB%93%20s%C6%A1%20k%E1%BB%B9%20thu%E1%BA%ADt%20th%C6%B0%C6%A1ng%20m%E1%BA%A1i%20(Tier%20III)_minhtn3.pdf",
+        "tags": [
+            "Data center",
+            "Tier III",
+            "Cơ sở hạ tầng"
+        ]
+    },
+    {
+        "category": "Học tập",
+        "date": "2026-12-11",
+        "title": "Viettel An Khánh — Trung tâm dữ liệu Tier III quy mô hyperscale",
+        "titleEn": "Viettel An Khanh — Tier III Hyperscale Data Center",
+        "image": "assets/hoc-tap/an-khanh-tier-iii.svg",
+        "imageAlt": "Minh họa trung tâm dữ liệu Viettel An Khánh / Illustration of Viettel An Khanh data center",
+        "coreValue": "Hồ sơ thể hiện cách chuyển mục tiêu hyperscale thành các lớp thiết kế cụ thể: quy mô điện, tải CNTT, làm mát, UPS, máy phát và mục tiêu vận hành xanh.",
+        "coreValueEn": "The profile translates a hyperscale ambition into design layers: power scale, IT load, cooling, UPS, generators, and greener operations.",
+        "excerpt": "Giai đoạn 1 tại Hoài Đức, Hà Nội được tài liệu nêu có công suất thiết kế 60 MW, tải CNTT tối đa 21,85 MW, khoảng 22.680 m² sàn và mục tiêu PUE 1,5 ở cấu hình công suất kết nối; dự kiến vận hành Q2/2026.",
+        "excerptEn": "For Phase 1 in Hoai Duc, Hanoi, the profile states 60 MW designed power, 21.85 MW maximum IT load, about 22,680 m² of floor area, and PUE 1.5 at the connected-load configuration; service is planned for Q2 2026.",
+        "insight": "Không nên đọc riêng con số 60 MW như công suất tải CNTT: hồ sơ tách công suất thiết kế, công suất kết nối và tải CNTT tối đa. Ở cấu hình nêu trong tài liệu, UPS module 600 kVA N+N, máy phát N+1 và chiller 10+2 tạo các lớp dự phòng; các chỉ số cần được hiểu đúng theo giả định thiết kế.",
+        "insightEn": "The 60 MW figure should not be mistaken for IT load: the profile distinguishes designed power, connected load, and maximum IT load. It describes 600 kVA N+N modular UPS, N+1 generators, and 10+2 chillers as redundancy layers; interpret each metric within its stated design assumptions.",
+        "application": "Khi so sánh nhà cung cấp, hãy tách MW thiết kế, MVA kết nối và MW tải CNTT; ghi rõ PUE ứng với mức tải nào và kiểm tra điều kiện đo lường.",
+        "applicationEn": "When comparing providers, separate designed MW, connected MVA, and IT-load MW; note the load level behind each PUE and verify measurement conditions.",
+        "source": "Viettel An Khánh Data Center — Technical & Commercial Profile (PPTX)",
+        "sourceUrl": "assets/hoc-tap/Viettel_An_Khanh_DC_Technical_Commercial_Profile_EN.pptx",
+        "tags": [
+            "Hyperscale",
+            "Tier III",
+            "PUE",
+            "AI-ready"
+        ]
+    },
+    {
+        "category": "Học tập",
+        "date": "2026-12-11",
+        "title": "Viettel TT1 — Hồ sơ kỹ thuật trung tâm dữ liệu Tier III",
+        "titleEn": "Viettel TT1 — Tier III Data Center Technical Profile",
+        "image": "assets/hoc-tap/tt1-3m2-profile.svg",
+        "imageAlt": "Sơ đồ kiến trúc dự phòng 3M2 và các khối tải CNTT của TT1 / Diagram of TT1's 3M2 redundancy architecture and IT load",
+        "coreValue": "Thiết kế 3M2 phân tán dự phòng các hệ thống thiết yếu; khả năng tin cậy phải được đánh giá đồng thời với cách phân vùng tải, đường cấp điện và vận hành bảo trì.",
+        "coreValueEn": "The distributed 3M2 design provides redundancy across critical systems. Reliability must be assessed together with load zoning, power paths, and maintenance operations.",
+        "excerpt": "Tài liệu nêu công suất CNTT sử dụng 8.530 kW, 1.132 rack, 8 phòng máy, diện tích sàn 11.622 m² và cấu hình hệ thống điện CNTT 3×(3M2) cùng khu MEC 1×(3M2).",
+        "excerptEn": "The profile lists 8,530 kW usable IT capacity, 1,132 racks, eight data halls, 11,622 m² gross floor area, and 3×(3M2) distributed redundant IT systems plus 1×(3M2) for MEC.",
+        "insight": "TT1 minh họa cách thiết kế dự phòng được biểu diễn qua nhiều khối hệ thống thay vì một con số Tier đơn lẻ. Hồ sơ còn nêu vòng điện 22 kV, 12 máy phát, chiller 6×1.000 RT cấu hình N+2 và mật độ tham chiếu 10 kW/rack; đây là dữ liệu để đặt câu hỏi về phân tải, bảo trì và giới hạn công suất.",
+        "insightEn": "TT1 shows redundancy as multiple system blocks rather than a single Tier label. The profile also lists a 22 kV loop, 12 generators, 6×1,000 RT chillers in N+2, and a 10 kW/rack reference density—useful prompts for examining load distribution, maintenance, and capacity limits.",
+        "application": "Vẽ sơ đồ luồng điện từ nguồn tới rack và đánh dấu điểm chuyển nguồn, vùng ảnh hưởng khi sự cố, cũng như thiết bị có thể bảo trì đồng thời.",
+        "applicationEn": "Map the power path from utility to rack and mark transfer points, fault-impact zones, and equipment that can be maintained concurrently.",
+        "source": "Viettel TT1 — Technical Profile (PPTX)",
+        "sourceUrl": "assets/hoc-tap/TTDL_Viettel_TT1_Technical_Profile_EN.pptx",
+        "tags": [
+            "3M2",
+            "Tier III",
+            "Điện dự phòng",
+            "MEC"
+        ]
+    }
   ]
 };
 
