@@ -395,26 +395,7 @@ window.BLOG_DATA = {
         "PUE"
       ]
     },
-    {
-      "title": "Viettel Hòa Lạc 2: phân tích hồ sơ kỹ thuật Tier III",
-      "image": "assets/hoc-tap/hoa-lac-2-tier-iii.svg",
-      "imageAlt": "Sơ đồ lớp hạ tầng của trung tâm dữ liệu Viettel Hòa Lạc 2",
-      "coreValue": "Tier III được thể hiện qua khả năng bảo trì đồng thời và dự phòng trên các hệ thống trọng yếu. Khi đánh giá hồ sơ, hãy nối thiết kế kỹ thuật với vận hành, dịch vụ colocation và SLA.",
-      "category": "Học tập",
-      "date": "2026-12-11",
-      "source": "Hồ sơ kỹ thuật thương mại — Viettel Data Center Hòa Lạc 2",
-      "sourceUrl": "assets/hoc-tap/TTDL_Viettel_Hoa_Lac_2_-_Ho_so_ky_thuat_thuong_mai_(Tier_III)_minhtn3.pptx",
-      "excerpt": "Một case study về cơ sở Tier III tại Khu Công nghệ cao Hòa Lạc: bố trí theo tầng, hai tuyến điện, UPS và PDU dự phòng, làm mát N+2, mạng, giám sát, an ninh, colocation và cam kết SLA.",
-      "insight": "Hồ sơ nêu công suất thiết kế 30 MW, diện tích sàn 21.000 m², PUE mục tiêu ≤ 1,6 và SLA sẵn sàng 99,982%. Đây là số liệu theo tài liệu được cung cấp; khi sử dụng cần đối chiếu với hồ sơ/hợp đồng hiện hành và phạm vi áp dụng.",
-      "reflection": "",
-      "application": "Thử vẽ lại kiến trúc theo chuỗi nguồn điện → UPS/PDU → rack, rồi theo chuỗi chiller → In-row → phòng máy. Đánh dấu dự phòng, điểm bảo trì và cách các cam kết SLA được hỗ trợ bởi quy trình vận hành.",
-      "tags": [
-        "Viettel Hòa Lạc 2",
-        "Tier III",
-        "Colocation",
-        "Điện · Làm mát · SLA"
-      ]
-    },
+,
 
   ]
 };
