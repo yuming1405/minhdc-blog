@@ -433,8 +433,8 @@ window.BLOG_DATA = {
         "insightEn": "The 60 MW figure should not be mistaken for IT load: the profile distinguishes designed power, connected load, and maximum IT load. It describes 600 kVA N+N modular UPS, N+1 generators, and 10+2 chillers as redundancy layers; interpret each metric within its stated design assumptions.",
         "application": "Khi so sánh nhà cung cấp, hãy tách MW thiết kế, MVA kết nối và MW tải CNTT; ghi rõ PUE ứng với mức tải nào và kiểm tra điều kiện đo lường.",
         "applicationEn": "When comparing providers, separate designed MW, connected MVA, and IT-load MW; note the load level behind each PUE and verify measurement conditions.",
-        "source": "Viettel An Khánh Data Center — Technical & Commercial Profile (PPTX)",
-        "sourceUrl": "assets/hoc-tap/Viettel_An_Khanh_DC_Technical_Commercial_Profile_EN.pptx",
+        "source": "Viettel An Khánh Data Center — Technical & Commercial Profile (PDF)",
+        "sourceUrl": "assets/hoc-tap/Viettel_An_Khanh_DC_Technical_Commercial_Profile_EN.pdf",
         "tags": [
             "Hyperscale",
             "Tier III",
@@ -457,8 +457,8 @@ window.BLOG_DATA = {
         "insightEn": "TT1 shows redundancy as multiple system blocks rather than a single Tier label. The profile also lists a 22 kV loop, 12 generators, 6×1,000 RT chillers in N+2, and a 10 kW/rack reference density—useful prompts for examining load distribution, maintenance, and capacity limits.",
         "application": "Vẽ sơ đồ luồng điện từ nguồn tới rack và đánh dấu điểm chuyển nguồn, vùng ảnh hưởng khi sự cố, cũng như thiết bị có thể bảo trì đồng thời.",
         "applicationEn": "Map the power path from utility to rack and mark transfer points, fault-impact zones, and equipment that can be maintained concurrently.",
-        "source": "Viettel TT1 — Technical Profile (PPTX)",
-        "sourceUrl": "assets/hoc-tap/TTDL_Viettel_TT1_Technical_Profile_EN.pptx",
+        "source": "Viettel TT1 — Technical Profile (PDF)",
+        "sourceUrl": "assets/hoc-tap/TTDL_Viettel_TT1_Technical_Profile_EN.pdf",
         "tags": [
             "3M2",
             "Tier III",
