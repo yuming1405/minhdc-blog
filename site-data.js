@@ -178,7 +178,7 @@ window.BLOG_DATA = {
     {
       "title": "New Orleans siết quy định với dự án trung tâm dữ liệu",
       image: "https://images.axios.com/rY-yYwW6RodMiekLXRy0nS0WpsE=/0x0:1920x1080/1920x1080/2026/08/12/1786567421704.jpeg?w=1600",
-      imageAlt: "Ảnh minh họa máy chủ trung tâm dữ liệu của Axios",
+      imageAlt: "máy chủ trung tâm dữ liệu của Axios",
       coreValue: "Sự chấp nhận của cộng đồng và quy hoạch địa phương đang trở thành điều kiện quan trọng để triển khai trung tâm dữ liệu.",
       "category": "Công việc",
       "date": "2026-12-10",
