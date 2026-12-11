@@ -56,7 +56,7 @@ window.BLOG_DATA = {
     },
     {
       title: "Why Nations Fail",
-      image: "https://cdn.gramedia.com/uploads/product-metas/7y-nrpg314.jpg",
+      image: "https://covers.openlibrary.org/b/isbn/9780307719225-L.jpg",
       imageAlt: "Ảnh bìa Why Nations Fail của Daron Acemoglu và James A. Robinson",
       coreValue: "Thể chế định hình cách quyền lực và cơ hội được phân bổ; thể chế bao trùm có thể khuyến khích đổi mới và mở rộng thịnh vượng.",
       category: "Sách",
@@ -86,7 +86,7 @@ window.BLOG_DATA = {
     },
     {
       title: "Good Economics for Hard Times",
-      image: "https://cdn1.fahasa.com/media/catalog/product/9/7/9781541788947.jpg",
+      image: "https://covers.openlibrary.org/b/isbn/9781541788947-L.jpg",
       imageAlt: "Ảnh bìa Good Economics for Hard Times của Banerjee và Duflo",
       coreValue: "Những quyết định chính sách tốt cần dựa trên bằng chứng và xem xét minh bạch cả lợi ích lẫn chi phí giữa các nhóm.",
       category: "Sách",
@@ -161,7 +161,7 @@ window.BLOG_DATA = {
     },
     {
       title: "Co-Intelligence",
-      image: "https://cdn.penguin.co.uk/dam-assets/books/9780753560778/9780753560778-jacket-large.jpg",
+      image: "https://covers.openlibrary.org/b/isbn/9780593716717-L.jpg",
       imageAlt: "Ảnh bìa Co-Intelligence của Ethan Mollick",
       coreValue: "AI hữu ích nhất khi được dùng như cộng sự để mở rộng khả năng làm việc, còn con người vẫn kiểm chứng và chịu trách nhiệm cho kết quả.",
       category: "Sách",
