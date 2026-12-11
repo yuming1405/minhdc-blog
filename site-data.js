@@ -144,6 +144,177 @@ window.BLOG_DATA = {
       application: "Gợi ý: chọn một tác vụ lặp lại, thử AI như cộng sự nháp, rồi ghi lại phần nào hữu ích, phần nào cần kiểm tra và điều gì vẫn cần con người quyết định.",
       tags: ["Công nghệ", "AI", "Công việc"]
     }
+    ,
+    {
+      "title": "New Orleans siết quy định với dự án trung tâm dữ liệu",
+      "category": "Công việc",
+      "date": "2026-12-10",
+      "source": "Axios — New Orleans proposed data center regulations to further tighten",
+      "sourceUrl": "https://www.axios.com/local/new-orleans/2026/12/10/new-orleans-data-center-regulations-jp-morrell",
+      "excerpt": "Hội đồng thành phố New Orleans dự kiến thắt chặt thêm quy định đối với các dự án trung tâm dữ liệu trước cuộc bỏ phiếu ngày 17/12.",
+      "insight": "Địa điểm xây dựng và sự đồng thuận của cộng đồng đang trở thành ràng buộc thực tế bên cạnh chip và điện năng.",
+      "reflection": "",
+      "application": "Theo dõi các điều kiện cấp phép, tiếng ồn, nước và nguồn điện tại địa phương trước khi đánh giá tính khả thi của một dự án.",
+      "tags": [
+        "AI",
+        "Data center",
+        "Quy định",
+        "Cộng đồng"
+      ]
+    },
+    {
+      "title": "Nscale tạm dừng xây trung tâm dữ liệu phục vụ Anthropic",
+      "category": "Công việc",
+      "date": "2026-12-09",
+      "source": "Bloomberg — Nscale Pauses Construction of a Major Data Center for Anthropic",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+      "excerpt": "Nscale cho biết sẽ tạm dừng một phần công việc tại khu Monarch, West Virginia, trong lúc thu xếp tài chính; dự án dự kiến hỗ trợ năng lực tính toán cho Anthropic.",
+      "insight": "Nhu cầu AI lớn chưa đủ bảo đảm dự án sẽ hoàn thành: vốn, bảo lãnh tín dụng và tiến độ xây dựng cũng quyết định nguồn cung compute.",
+      "reflection": "",
+      "application": "Khi xem một cam kết năng lực AI, hãy kiểm tra cả nguồn vốn, mốc vận hành và điều khoản nếu nhà cung cấp chậm giao.",
+      "tags": [
+        "AI",
+        "Data center",
+        "Tài chính",
+        "Nscale"
+      ]
+    },
+    {
+      "title": "Samsung mua công ty công nghệ làm mát trung tâm dữ liệu",
+      "category": "Công việc",
+      "date": "2026-12-09",
+      "source": "Associated Press — Samsung Electronics to acquire data center cooling tech company Modexus for $14.5B",
+      "sourceUrl": "https://apnews.com/article/6f897850e8d41fbd6f91d18fe3371768",
+      "excerpt": "AP đưa tin Samsung dự định mua Modexus Solutions, nhà cung cấp hệ thống làm mát thương mại và trung tâm dữ liệu, trong chiến lược mở rộng vào hạ tầng AI.",
+      "insight": "Làn sóng AI đang kéo đầu tư xuống các lớp hạ tầng phụ trợ như HVAC và tản nhiệt, nơi mật độ máy chủ cao làm bài toán nhiệt trở nên cấp thiết.",
+      "reflection": "",
+      "application": "Khi khảo sát một cơ sở AI, hãy xem công suất làm mát, hiệu suất sử dụng điện và khả năng nâng cấp cùng với cấu hình máy chủ.",
+      "tags": [
+        "AI",
+        "Data center",
+        "Làm mát",
+        "Hạ tầng"
+      ]
+    },
+    {
+      "title": "Dự báo chi tiêu của các nhà cung cấp neocloud bị hạ mạnh",
+      "category": "Công việc",
+      "date": "2026-12-07",
+      "source": "Bloomberg — Data Center Fears Spur 40% Cut to Neocloud Spending Outlook",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes",
+      "excerpt": "Bloomberg Intelligence giảm dự báo tổng chi tiêu vốn của nhóm neocloud giai đoạn 2027–2030 xuống 754,8 tỷ USD, từ mức dự báo trước 1,27 nghìn tỷ USD, với các trở ngại về vốn, cấp phép và xây dựng.",
+      "insight": "Kỳ vọng tăng trưởng AI có thể rất cao nhưng kế hoạch đầu tư hạ tầng vẫn nhạy cảm với khả năng huy động vốn và thời gian triển khai.",
+      "reflection": "",
+      "application": "Đối chiếu dự báo nhu cầu AI với công suất đã vận hành thực tế và các nguồn tài chính đã cam kết.",
+      "tags": [
+        "AI",
+        "Neocloud",
+        "Data center",
+        "Đầu tư"
+      ]
+    },
+    {
+      "title": "Koç mua cổ phần chi phối hãng làm mát Güntner",
+      "category": "Công việc",
+      "date": "2026-12-07",
+      "source": "Bloomberg — Koc to Acquire Güntner in $1.8 Billion Data Center Cooling Bet",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-07/koc-to-acquire-guntner-in-1-8-billion-data-center-cooling-bet",
+      "excerpt": "Koç Holding đồng ý mua 75% Güntner, nhà sản xuất hệ thống trao đổi nhiệt của Đức; thương vụ định giá doanh nghiệp khoảng 1,69 tỷ euro.",
+      "insight": "Nhu cầu trung tâm dữ liệu đang khiến năng lực tản nhiệt và quản lý nước trở thành tài sản chiến lược trong chuỗi cung ứng.",
+      "reflection": "",
+      "application": "Tìm hiểu sự khác nhau giữa làm mát khô, làm mát bay hơi và làm mát chất lỏng khi đánh giá lựa chọn thiết kế cơ sở.",
+      "tags": [
+        "Data center",
+        "Làm mát",
+        "M&A",
+        "Năng lượng"
+      ]
+    },
+    {
+      "title": "AirTrunk dự kiến đầu tư khoảng 19 tỷ USD vào trung tâm dữ liệu tại Nhật",
+      "category": "Công việc",
+      "date": "2026-12-03",
+      "source": "Bloomberg — AirTrunk Plans About $20 Billion for Japan Data Center Buildout",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-04/airtrunk-plans-about-20-billion-for-japan-data-center-buildout",
+      "excerpt": "Nhà vận hành AirTrunk dự kiến đầu tư khoảng 3 nghìn tỷ yen vào các trung tâm dữ liệu mới tại Nhật Bản, bổ sung khoảng 900 MW năng lực tính toán.",
+      "insight": "Đầu tư colocation quy mô lớn đang lan rộng ở châu Á để đáp ứng nhu cầu đám mây và AI; nguồn điện và tiến độ kết nối lưới sẽ định hình tốc độ mở rộng.",
+      "reflection": "",
+      "application": "Khi so sánh thị trường colocation, hãy theo dõi công suất MW, vị trí, khách thuê mục tiêu và khả năng cấp điện theo giai đoạn.",
+      "tags": [
+        "Colocation",
+        "Data center",
+        "Nhật Bản",
+        "AI"
+      ]
+    },
+    {
+      "title": "Các nhà lập pháp Arkansas đề xuất trung tâm dữ liệu trả thêm chi phí điện",
+      "category": "Công việc",
+      "date": "2026-12-04",
+      "source": "Axios — Lawmakers float new data center power pay",
+      "sourceUrl": "https://www.axios.com/local/nw-arkansas/2026/12/04/lawmakers-float-new-data-center-power-pay",
+      "excerpt": "Các nhà lập pháp Arkansas đang bàn về cơ chế buộc dự án trung tâm dữ liệu đóng góp chi phí điện và hạ tầng mà dự án gây ra.",
+      "insight": "Tranh luận về ai trả tiền cho nâng cấp lưới điện có thể dẫn tới thay đổi trong chi phí vận hành và mô hình hợp đồng của các trung tâm dữ liệu.",
+      "reflection": "",
+      "application": "Khi phân tích một thị trường, hãy xem biểu giá cho khách hàng công suất lớn, quy định phân bổ chi phí lưới và cam kết với cộng đồng.",
+      "tags": [
+        "Năng lượng",
+        "Data center",
+        "Chính sách",
+        "Chi phí"
+      ]
+    },
+    {
+      "title": "Nước trở thành tài nguyên chiến lược trong làn sóng AI",
+      "category": "Công việc",
+      "date": "2026-12-02",
+      "source": "Bloomberg — Water Has Become as Important as Oil in AI Boom, Veolia CEO Says",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-02/water-has-become-as-important-as-oil-in-ai-boom-veolia-ceo-says",
+      "excerpt": "Lãnh đạo Veolia cảnh báo nhu cầu làm mát trung tâm dữ liệu làm tăng cạnh tranh nguồn nước tại các khu vực khan hiếm; công nghệ tiết kiệm nước có thể mở ra cơ hội mới.",
+      "insight": "Khả năng tiếp cận nước, cùng với điện, có thể quyết định nơi đặt cơ sở và công nghệ làm mát nào phù hợp.",
+      "reflection": "",
+      "application": "Bổ sung rủi ro nước vào đánh giá địa điểm: nguồn cấp, mức tiêu thụ, mùa khô và phương án tái sử dụng nhiệt/nước.",
+      "tags": [
+        "AI",
+        "Data center",
+        "Nước",
+        "Bền vững"
+      ]
+    },
+    {
+      "title": "Nhu cầu điện Malaysia có thể tăng hơn gấp đôi đến năm 2050",
+      "category": "Công việc",
+      "date": "2026-11-27",
+      "source": "Bloomberg — Data Centers to Double Malaysian Electricity Demand by 2050",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-27/data-centers-to-double-malaysian-electricity-demand-by-2050",
+      "excerpt": "Dự báo của Malaysia cho thấy nhu cầu điện toàn quốc có thể tăng mạnh đến năm 2050, trong đó mở rộng trung tâm dữ liệu là một động lực lớn.",
+      "insight": "Tăng trưởng hạ tầng số có thể định hình quy hoạch điện quốc gia trong nhiều thập kỷ, vượt khỏi phạm vi riêng của ngành công nghệ.",
+      "reflection": "",
+      "application": "Theo dõi quy hoạch lưới, nguồn phát mới và cơ chế thị trường điện dành cho khách hàng tiêu thụ công suất lớn ở Đông Nam Á.",
+      "tags": [
+        "Năng lượng",
+        "Malaysia",
+        "Data center",
+        "AI"
+      ]
+    },
+    {
+      "title": "Làn sóng trung tâm dữ liệu AI ở vùng Paris tạo sức ép năng lượng và môi trường",
+      "category": "Công việc",
+      "date": "2026-12-01",
+      "source": "Le Monde — Boom of AI data-centers in Paris region poses energy and environmental challenges",
+      "sourceUrl": "https://www.lemonde.fr/en/economy/article/2026/12/01/boom-of-ai-data-centers-in-paris-region-poses-energy-and-environmental-challenges_6792403_19.html",
+      "excerpt": "Le Monde ghi nhận các dự án trung tâm dữ liệu lớn tại vùng Paris, trong đó có dự án được đề xuất lên tới 1,4 GW, làm nổi bật bài toán điện năng và tác động môi trường.",
+      "insight": "Ngay cả khi vốn và nhu cầu sẵn có, tính khả thi của trung tâm dữ liệu còn gắn với quy hoạch địa phương, năng lực lưới và đánh giá môi trường.",
+      "reflection": "",
+      "application": "Khi đọc thông tin về một dự án, phân biệt công suất được đề xuất, được cấp phép, đang xây và đã vận hành.",
+      "tags": [
+        "AI",
+        "Data center",
+        "Năng lượng",
+        "Pháp"
+      ]
+    }
   ]
 };
 
