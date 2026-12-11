@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f8">
+  <title>Quản trị · TNM’s Blog</title>
+  <link rel="stylesheet" href="styles.css?v=20261211-12">
+  <style>
+    :root{--admin-ink:#152437;--admin-muted:#627286;--admin-line:#dce3ec;--admin-paper:#fff;--admin-bg:#f4f7fb;--admin-blue:#2764d8}
+    body{background:var(--admin-bg);color:var(--admin-ink)}
+    .admin-shell{width:min(1040px,calc(100% - 32px));margin:0 auto;padding:32px 0 64px}
+    .admin-head{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:24px}
+    .admin-brand{font-size:20px;font-weight:800;color:inherit;text-decoration:none}
+    .admin-brand span{color:var(--admin-blue)}
+    .admin-head a.back{color:var(--admin-blue);font-weight:700;text-decoration:none}
+    .admin-intro{margin-bottom:20px}.admin-intro h1{font-size:clamp(28px,4vw,42px);margin:0 0 8px;letter-spacing:-.04em}.admin-intro p{color:var(--admin-muted);margin:0;line-height:1.65}
+    .admin-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;align-items:start}
+    .admin-panel{background:var(--admin-paper);border:1px solid var(--admin-line);border-radius:18px;padding:22px;box-shadow:0 8px 24px #233b5810}
+    .admin-panel h2{font-size:18px;margin:0 0 16px}.admin-panel h3{font-size:15px;margin:22px 0 12px}
+    .field{display:grid;gap:6px;margin-bottom:14px}.field label,.menu-label{font-size:13px;font-weight:700}
+    .field input,.field textarea,.field select,.menu-row input{box-sizing:border-box;width:100%;border:1px solid var(--admin-line);border-radius:10px;background:#fff;padding:11px 12px;font:inherit;color:var(--admin-ink)}
+    .field textarea{min-height:100px;resize:vertical;line-height:1.55}.field small,.help{font-size:12px;color:var(--admin-muted);line-height:1.55}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .menu-row{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;margin:8px 0}
+    .menu-row button,.secondary{border:1px solid var(--admin-line);background:#fff;border-radius:9px;padding:9px 11px;cursor:pointer;color:var(--admin-ink)}
+    .primary{border:0;background:var(--admin-blue);color:white;font:inherit;font-weight:800;border-radius:10px;padding:12px 17px;cursor:pointer}
+    .primary:disabled{opacity:.55;cursor:wait}.danger{color:#a62d36!important}
+    .status{display:none;margin-top:14px;border-radius:10px;padding:12px 14px;line-height:1.5;font-size:14px}.status.show{display:block}.status.ok{background:#e9f8ee;color:#145b2c}.status.err{background:#fff0ef;color:#8b2723}.status.info{background:#edf4ff;color:#244c8e}
+    .token-note{border-left:3px solid #e4ad35;padding:10px 12px;background:#fff9e8;border-radius:0 8px 8px 0;color:#594718;font-size:12px;line-height:1.55;margin:12px 0 16px}
+    .image-preview{max-width:100%;max-height:180px;object-fit:contain;border-radius:10px;border:1px solid var(--admin-line);display:none;margin-top:8px}.image-preview.show{display:block}
+    .side-copy{font-size:13px;line-height:1.65;color:var(--admin-muted)}.side-copy ol{padding-left:19px}.side-copy li{margin:7px 0}
+    .inline-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.form-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:18px}
+    .small-status{font-size:12px;color:var(--admin-muted)}
+    @media(max-width:800px){.admin-grid{grid-template-columns:1fr}.two-col{grid-template-columns:1fr}.admin-panel{padding:18px}}
+    @media(max-width:520px){.menu-row{grid-template-columns:1fr 1fr}.menu-row button{grid-column:1/-1}.admin-shell{width:min(100% - 22px,1040px);padding-top:20px}}
+  </style>
+</head>
+<body>
+  <main class="admin-shell">
+    <header class="admin-head">
+      <a class="admin-brand" href="./">TNM<span>’s</span> Blog</a>
+      <a class="back" href="./">← Về trang blog</a>
+    </header>
+    <section class="admin-intro">
+      <h1>Quản trị nội dung</h1>
+      <p>Thêm hoặc chỉnh sửa ghi chép, tải ảnh lên repo và tự sắp xếp menu.</p>
+    </section>
+    <div class="admin-grid">
+      <section class="admin-panel">
+        <h2>Bài viết</h2>
+        <div class="field"><label for="entrySelect">Chọn bài để sửa</label><select id="entrySelect"></select></div>
+        <div class="two-col">
+          <div class="field"><label for="title">Tiêu đề *</label><input id="title" required maxlength="180" placeholder="Tên bài viết"></div>
+          <div class="field"><label for="titleEn">Tiêu đề tiếng Anh (nếu có)</label><input id="titleEn" maxlength="180" placeholder="English title"></div>
+        </div>
+        <div class="two-col">
+          <div class="field"><label for="category">Chủ đề *</label><select id="category"></select></div>
+          <div class="field"><label for="date">Ngày ghi chép</label><input id="date" type="date"></div>
+        </div>
+        <div class="field"><label for="source">Nguồn / tác giả</label><input id="source" maxlength="240" placeholder="Ví dụ: Tên sách — Tác giả"></div>
+        <div class="field"><label for="sourceUrl">Liên kết nguồn</label><input id="sourceUrl" type="url" placeholder="https://... hoặc đường dẫn tài liệu trong repo"></div>
+        <div class="field"><label for="excerpt">Tóm tắt *</label><textarea id="excerpt" required placeholder="Tóm tắt nội dung để người đọc nắm nhanh"></textarea></div>
+        <div class="field"><label for="coreValue">Giá trị cốt lõi</label><textarea id="coreValue" placeholder="Tri thức quan trọng nhất rút ra"></textarea></div>
+        <div class="field"><label for="insight">Nội dung chính / điều đúc kết</label><textarea id="insight" placeholder="Góc nhìn và điều bạn muốn lưu lại"></textarea></div>
+        <div class="field"><label for="application">Cách áp dụng</label><textarea id="application" placeholder="Có thể áp dụng điều này vào đâu?"></textarea></div>
+        <div class="field"><label for="reflection">Suy ngẫm cá nhân</label><textarea id="reflection" placeholder="Ý kiến hoặc câu hỏi của riêng bạn"></textarea></div>
+        <div class="two-col">
+          <div class="field"><label for="tags">Từ khóa</label><input id="tags" placeholder="AI, Công nghệ, Kinh tế"></div>
+          <div class="field"><label for="imageUrl">URL ảnh (tùy chọn)</label><input id="imageUrl" placeholder="Để trống nếu tải ảnh từ máy"></div>
+        </div>
+        <div class="field">
+          <label for="imageFile">Tải ảnh từ máy</label>
+          <input id="imageFile" type="file" accept="image/jpeg,image/png,image/webp,image/gif">
+          <small>Ảnh sẽ được lưu trong assets/uploads/ của repo. Tối đa 15 MB.</small>
+          <img class="image-preview" id="imagePreview" alt="Xem trước ảnh đã chọn">
+        </div>
+        <div class="form-actions">
+          <button class="primary" id="publish" type="button">Lưu bài lên GitHub</button>
+          <button class="secondary" id="newEntry" type="button">Tạo bài mới</button>
+          <span class="small-status" id="entryHint"></span>
+        </div>
+        <div class="status" id="entryStatus" role="status"></div>
+      </section>
+      <aside>
+        <section class="admin-panel">
+          <h2>Kết nối GitHub</h2>
+          <div class="field"><label for="token">Fine-grained personal access token</label><input id="token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…"></div>
+          <div class="token-note">Token chỉ được giữ trong bộ nhớ của tab này và gửi trực tiếp tới GitHub API. Không dán token vào nội dung bài viết; đóng tab để xóa token khỏi phiên.</div>
+          <p class="help">Token cần quyền Contents: Read and write và chỉ giới hạn vào repo yuming1405/minhdc-blog.</p>
+          <div class="status" id="authStatus" role="status"></div>
+        </section>
+        <section class="admin-panel" style="margin-top:18px">
+          <h2>Menu trên blog</h2>
+          <div id="menuRows"></div>
+          <div class="inline-actions"><button class="secondary" id="addMenu" type="button">+ Thêm mục menu</button><button class="primary" id="saveMenu" type="button">Lưu menu</button></div>
+          <div class="status" id="menuStatus" role="status"></div>
+        </section>
+        <section class="admin-panel side-copy" style="margin-top:18px">
+          <h2>Cách dùng</h2>
+          <ol>
+            <li>Tạo token fine-grained, chọn riêng repo minhdc-blog và quyền Contents Read and write.</li>
+            <li>Dán token vào ô kết nối. Không gửi token cho người khác.</li>
+            <li>Điền nội dung, chọn ảnh nếu cần rồi bấm Lưu bài lên GitHub.</li>
+            <li>GitHub Pages sẽ tự cập nhật blog sau khi commit hoàn tất.</li>
+          </ol>
+          <p>Trang này là giao diện công khai; chỉ người có token hợp lệ mới có thể ghi vào repo.</p>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <script src="site-data.js?v=20261211-12"></script>
+  <script>
+  (() => {
+    "use strict";
+    const REPO = "yuming1405/minhdc-blog";
+    const BRANCH = "main";
+    const $ = (s) => document.querySelector(s);
+    const tokenEl = $("#token");
+    const status = (id, message, kind="info") => { const el=$(id); el.textContent=message; el.className="status show "+kind; };
+    let editTitle = null;
+    let currentImageUrl = "";
+    const data = window.BLOG_DATA;
+    const escapeHtml = (v="") => String(v).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+    const slug = (v="image") => v.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/Đ/g,"D").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,72)||"image";
+    const today = () => new Date().toISOString().slice(0,10);
+    const setField = (id,value="") => { $(id).value=value||""; };
+    function showPreview(url) { const img=$("#imagePreview"); if(url){img.src=url;img.classList.add("show")}else{img.removeAttribute("src");img.classList.remove("show")} }
+    function fillCategories(selected="") {
+      const cats=[...new Set([...(data.categories||[]),selected].filter(Boolean))];
+      $("#category").innerHTML=cats.map(c=>'<option value="'+escapeHtml(c)+'">'+escapeHtml(c)+'</option>').join("");
+      if(selected) $("#category").value=selected;
+    }
+    function fillEntryList(selected="new") {
+      $("#entrySelect").innerHTML='<option value="new">＋ Bài mới</option>'+data.entries.map((e,i)=>'<option value="'+i+'">'+escapeHtml(e.title||"Bài chưa có tiêu đề")+'</option>').join("");
+      $("#entrySelect").value=selected;
+    }
+    function loadEntry(value="new") {
+      const e=value==="new"?null:data.entries[Number(value)];
+      editTitle=e?.title||null;
+      currentImageUrl=e?.image||"";
+      setField("#title",e?.title);setField("#titleEn",e?.titleEn);setField("#source",e?.source);setField("#sourceUrl",e?.sourceUrl);
+      setField("#excerpt",e?.excerpt);setField("#coreValue",e?.coreValue);setField("#insight",e?.insight);
+      setField("#application",e?.application);setField("#reflection",e?.reflection);
+      setField("#tags",(e?.tags||[]).join(", "));setField("#imageUrl",e?.image||"");
+      setField("#date",e?.date||today());$("#imageFile").value="";showPreview(e?.image||"");
+      fillCategories(e?.category||data.categories?.[0]||"");$("#entryHint").textContent=e?"Đang sửa bài đã đăng":"Đang tạo bài mới";
+      $("#entryStatus").className="status";
+    }
+    function renderMenu(menu=data.menu||[]) {
+      $("#menuRows").innerHTML="";
+      menu.forEach(item=>addMenuRow(item.label,item.href));
+    }
+    function addMenuRow(label="",href="#top") {
+      const row=document.createElement("div");row.className="menu-row";
+      const name=document.createElement("input");name.placeholder="Tên mục";name.value=label;name.setAttribute("aria-label","Tên mục menu");
+      const link=document.createElement("input");link.placeholder="#library";link.value=href;link.setAttribute("aria-label","Liên kết menu");
+      const remove=document.createElement("button");remove.type="button";remove.className="danger";remove.textContent="Xóa";remove.addEventListener("click",()=>row.remove());
+      row.append(name,link,remove);$("#menuRows").append(row);
+    }
+    function readMenu() {
+      return [...$("#menuRows").querySelectorAll(".menu-row")].map(row=>({label:row.children[0].value.trim(),href:row.children[1].value.trim()})).filter(x=>x.label&&x.href);
+    }
+    function headers(tok=tokenEl.value.trim()) { return {"Authorization":"Bearer "+tok,"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28","Content-Type":"application/json"}; }
+    async function getFile(path,tok) {
+      const response=await fetch("https://api.github.com/repos/"+REPO+"/contents/"+path+"?ref="+BRANCH,{headers:headers(tok)});
+      if(!response.ok) throw new Error("Không đọc được "+path+" ("+response.status+"). Kiểm tra token và quyền Contents.");
+      const f=await response.json();
+      const raw=Uint8Array.from(atob(f.content.replace(/\n/g,"")),c=>c.charCodeAt(0));
+      return {sha:f.sha,text:new TextDecoder().decode(raw)};
+    }
+    function encodeBase64(text) {
+      const bytes=new TextEncoder().encode(text);let binary="";
+      for(let i=0;i<bytes.length;i+=0x8000) binary+=String.fromCharCode(...bytes.subarray(i,i+0x8000));
+      return btoa(binary);
+    }
+    async function putFile(path,content,sha,message,tok) {
+      const response=await fetch("https://api.github.com/repos/"+REPO+"/contents/"+path,{method:"PUT",headers:headers(tok),body:JSON.stringify({message,content:encodeBase64(content),branch:BRANCH,sha})});
+      const result=await response.json();
+      if(!response.ok) throw new Error(result.message||("GitHub từ chối cập nhật "+path+" ("+response.status+")."));
+      return result.content;
+    }
+    function freshData(source) {
+      const isolated={};
+      new Function("window",source+"\\nreturn window.BLOG_DATA;")(isolated);
+      if(!isolated.BLOG_DATA||!Array.isArray(isolated.BLOG_DATA.entries)) throw new Error("Không đọc được cấu trúc site-data.js.");
+      return isolated.BLOG_DATA;
+    }
+    function cacheBustedHtml(source) {
+      const d=new Date();const stamp=String(d.getFullYear())+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0")+"-"+Date.now().toString().slice(-7);
+      return source.replace(/\?v=[^"']+/g,"?v="+stamp);
+    }
+    async function saveSiteData(updatedData,tok) {
+      const apiData=await getFile("site-data.js",tok);
+      const apiIndex=await getFile("index.html",tok);
+      await putFile("site-data.js","window.BLOG_DATA = "+JSON.stringify(updatedData,null,2)+";\\n",apiData.sha,"Update blog content from admin page",tok);
+      await putFile("index.html",cacheBustedHtml(apiIndex.text),apiIndex.sha,"Refresh blog assets after content update",tok);
+    }
+    function readForm() {
+      const title=$("#title").value.trim(),excerpt=$("#excerpt").value.trim();
+      if(!title||!excerpt) throw new Error("Vui lòng điền tiêu đề và tóm tắt.");
+      const entry={title,titleEn:$("#titleEn").value.trim(),category:$("#category").value,date:$("#date").value||today(),source:$("#source").value.trim(),sourceUrl:$("#sourceUrl").value.trim(),excerpt,coreValue:$("#coreValue").value.trim(),insight:$("#insight").value.trim(),application:$("#application").value.trim(),reflection:$("#reflection").value.trim(),tags:$("#tags").value.split(",").map(x=>x.trim()).filter(Boolean),image:$("#imageUrl").value.trim(),imageAlt:$("#title").value.trim()};
+      return Object.fromEntries(Object.entries(entry).filter(([,v])=>v!==""&&v!==undefined));
+    }
+    async function uploadImage(file,tok,title) {
+      if(!file)return "";
+      if(file.size>15*1024*1024) throw new Error("Ảnh vượt quá giới hạn 15 MB.");
+      if(!/^image\/(jpeg|png|webp|gif)$/.test(file.type)) throw new Error("Chỉ nhận ảnh JPG, PNG, WebP hoặc GIF.");
+      const ext=({ "image/jpeg":"jpg","image/png":"png","image/webp":"webp","image/gif":"gif"})[file.type];
+      const path="assets/uploads/"+today().slice(0,7)+"/"+slug(title)+"-"+Date.now()+"."+ext;
+      const bytes=new Uint8Array(await file.arrayBuffer());let binary="";
+      for(let i=0;i<bytes.length;i+=0x8000) binary+=String.fromCharCode(...bytes.subarray(i,i+0x8000));
+      const base64=btoa(binary);
+      const response=await fetch("https://api.github.com/repos/"+REPO+"/contents/"+path,{method:"PUT",headers:headers(tok),body:JSON.stringify({message:"Upload illustration for "+title,content:base64,branch:BRANCH})});
+      const result=await response.json();if(!response.ok)throw new Error(result.message||"Không tải được ảnh lên GitHub.");
+      return path;
+    }
+    async function publishEntry() {
+      const tok=tokenEl.value.trim();if(!tok){status("#entryStatus","Dán Fine-grained token trước khi lưu.","err");tokenEl.focus();return;}
+      const button=$("#publish");button.disabled=true;
+      try{
+        status("#entryStatus","Đang kiểm tra quyền truy cập GitHub…","info");
+        const f=readForm();
+        const file=$("#imageFile").files[0];
+        const uploaded=await uploadImage(file,tok,f.title);
+        if(uploaded)f.image=uploaded;else if(!f.image&&currentImageUrl)f.image=currentImageUrl;
+        status("#entryStatus","Đang lưu bài và làm mới trang blog…","info");
+        const latest=await getFile("site-data.js",tok);const remote=freshData(latest.text);
+        if(editTitle){
+          const index=remote.entries.findIndex(e=>e.title===editTitle);
+          if(index<0)throw new Error("Bài đang sửa đã thay đổi trên GitHub. Tải lại trang rồi thử lại.");
+          remote.entries[index]={...remote.entries[index],...f};
+        }else remote.entries.unshift(f);
+        if(!remote.categories.includes(f.category))remote.categories.push(f.category);
+        await saveSiteData(remote,tok);
+        status("#entryStatus","Đã lưu bài và cập nhật GitHub Pages. Trang blog sẽ hiển thị bản mới sau khi GitHub Pages hoàn tất triển khai.","ok");
+        data.entries=remote.entries;data.categories=remote.categories;data.menu=remote.menu;
+        editTitle=f.title;currentImageUrl=f.image||"";fillEntryList(String(remote.entries.findIndex(e=>e.title===f.title)));$("#entryHint").textContent="Đã lưu thành công";
+      }catch(err){status("#entryStatus",err.message||"Có lỗi khi lưu nội dung.","err");}
+      finally{button.disabled=false;}
+    }
+    async function saveMenu() {
+      const tok=tokenEl.value.trim();if(!tok){status("#menuStatus","Dán Fine-grained token trước khi lưu.","err");tokenEl.focus();return;}
+      const button=$("#saveMenu");button.disabled=true;
+      try{
+        const latest=await getFile("site-data.js",tok);const remote=freshData(latest.text);
+        remote.menu=readMenu();if(!remote.menu.length)throw new Error("Menu cần có ít nhất một mục hợp lệ.");
+        await saveSiteData(remote,tok);data.menu=remote.menu;
+        status("#menuStatus","Đã lưu menu lên GitHub. Trang sẽ cập nhật sau khi GitHub Pages triển khai.","ok");
+      }catch(err){status("#menuStatus",err.message||"Không lưu được menu.","err");}
+      finally{button.disabled=false;}
+    }
+    $("#entrySelect").addEventListener("change",e=>loadEntry(e.target.value));
+    $("#newEntry").addEventListener("click",()=>{fillEntryList("new");loadEntry("new");});
+    $("#publish").addEventListener("click",publishEntry);
+    $("#addMenu").addEventListener("click",()=>addMenuRow("","#library"));
+    $("#saveMenu").addEventListener("click",saveMenu);
+    $("#imageFile").addEventListener("change",e=>{const file=e.target.files[0];if(file)showPreview(URL.createObjectURL(file));});
+    fillEntryList();fillCategories(data.categories?.[0]||"");renderMenu(data.menu||[]);loadEntry("new");
+  })();
+  </script>
+</body>
+</html>
