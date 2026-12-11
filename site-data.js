@@ -1,8 +1,8 @@
 window.BLOG_DATA = {
   // Tên, phần giới thiệu và nội dung chân trang có thể sửa tại đây.
   site: {
-    name: "Góc tri thức - MINHTHAN",
-    mark: "G",
+    name: "TNM’s Blog",
+    mark: "T",
     tagline: "Kho tri thức cá nhân",
     title: "Gom điều hay.\nNối thành hiểu biết.",
     highlight: "Nối thành hiểu biết.",
