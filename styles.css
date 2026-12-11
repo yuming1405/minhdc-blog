@@ -34,3 +34,6 @@ body.dark .core-preview,body.dark .modal-section:first-of-type{background:#292f4
 body.dark .core-preview p{color:#c5c9d4}
 @media(max-width:1100px){.card-visual{height:175px}}
 @media(max-width:760px){.card-visual{height:210px}.card-content{padding:16px}.card .name{font-size:18px}.card-excerpt{font-size:14px!important}.core-preview p{font-size:13px}.modal{padding:20px}.modal-visual{max-height:230px}}
+
+/* Bilingual study notes */
+.english-copy{display:block;margin-top:9px;padding-top:8px;border-top:1px solid var(--line);color:var(--muted);font-size:.94em;line-height:1.65}.english-copy small{display:block;margin-bottom:3px;color:var(--blue);font:600 10px var(--mono);letter-spacing:.08em}.english-title{display:block;margin-top:6px;color:var(--muted);font-size:.68em;font-weight:500;line-height:1.45}.core-preview .english-copy{margin-top:7px}.modal-section .english-copy{margin-top:10px}
