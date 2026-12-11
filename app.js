@@ -72,11 +72,13 @@ function renderTopics() {
   }));
 }
 
+function dual(vi, en) { return `${esc(vi || "")}${en ? `<span class="english-copy"><small>EN</small>${esc(en)}</span>` : ""}`; }
+
 function renderCards() {
   const term = searchTerm.trim().toLocaleLowerCase("vi");
   let matches = entries.filter((entry) => {
     const inCategory = activeCategory === "Tất cả" || entry.category === activeCategory;
-    const searchable = [entry.title, entry.category, entry.excerpt, entry.source, entry.insight, entry.reflection, ...(entry.tags || [])].join(" ").toLocaleLowerCase("vi");
+    const searchable = [entry.title, entry.titleEn, entry.category, entry.excerpt, entry.excerptEn, entry.source, entry.insight, entry.insightEn, entry.reflection, ...(entry.tags || [])].join(" ").toLocaleLowerCase("vi");
     return inCategory && (!term || searchable.includes(term));
   });
   const sort = $("#sortSelect").value;
@@ -94,8 +96,8 @@ function renderCards() {
         <div class="card-top"><span class="category-pill">${esc(entry.category || "Ghi chép")}</span><span class="date-label">${esc(formatDate(entry.date || ""))}</span></div>
         <h3 class="name">${esc(entry.title || "Chưa có tiêu đề")}</h3>
         <div class="domain">${esc(entry.source || "Ghi chép cá nhân")}</div>
-        <p class="card-excerpt">${esc(entry.excerpt || "")}</p>
-        ${entry.coreValue ? `<div class="core-preview"><strong>Giá trị cốt lõi</strong><p>${esc(entry.coreValue)}</p></div>` : ""}
+        <p class="card-excerpt">${dual(entry.excerpt, entry.excerptEn)}</p>
+        ${entry.coreValue ? `<div class="core-preview"><strong>Giá trị cốt lõi · Core value</strong><p>${dual(entry.coreValue, entry.coreValueEn)}</p></div>` : ""}
         <div class="tags"><span class="tag">${esc(entry.category || "Chưa phân loại")}</span>${(entry.tags || []).slice(0,2).map((tag) => `<span class="tag">${esc(tag)}</span>`).join("")}</div>
         <div class="card-bottom"><button class="detail-link" type="button" data-entry="${entries.indexOf(entry)}">Đọc nội dung ↗</button></div>
       </div>
@@ -106,9 +108,9 @@ function renderCards() {
 function openEntry(index) {
   const entry = entries[index];
   if (!entry) return;
-  const section = (heading, value) => value ? `<section class="modal-section"><h3>${esc(heading)}</h3><p>${esc(value)}</p></section>` : "";
+  const section = (heading, value, english) => value ? `<section class="modal-section"><h3>${esc(heading)}</h3><p>${dual(value, english)}</p></section>` : "";
   const source = entry.sourceUrl ? `<a href="${esc(entry.sourceUrl)}" target="_blank" rel="noreferrer">${esc(entry.source || "Mở nguồn tham khảo")} ↗</a>` : esc(entry.source || "Nguồn chưa ghi");
-  $("#modal").innerHTML = `<div class="modal-head"><div class="modal-meta">${esc(entry.category || "Ghi chép")} · ${esc(formatDate(entry.date || ""))}</div><button class="modal-close" type="button" aria-label="Đóng">×</button></div><h2 id="modalTitle">${esc(entry.title || "Ghi chép")}</h2><p class="modal-source">Nguồn: ${source}</p>${entry.image ? `<img class="modal-visual" src="${esc(entry.image)}" alt="${esc(entry.imageAlt || entry.title || "Ảnh minh họa")}" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ""}${section("Giá trị cốt lõi", entry.coreValue)}${section("Nội dung chính", entry.insight || entry.excerpt)}${section("Suy ngẫm của mình", entry.reflection)}${section("Cách áp dụng", entry.application)}${entry.tags?.length ? `<div class="modal-tags">${entry.tags.map((tag) => `<span class="tag">${esc(tag)}</span>`).join("")}</div>` : ""}`;
+  $("#modal").innerHTML = `<div class="modal-head"><div class="modal-meta">${esc(entry.category || "Ghi chép")} · ${esc(formatDate(entry.date || ""))}</div><button class="modal-close" type="button" aria-label="Đóng">×</button></div><h2 id="modalTitle">${esc(entry.title || "Ghi chép")}</h2><p class="modal-source">Nguồn: ${source}</p>${entry.image ? `<img class="modal-visual" src="${esc(entry.image)}" alt="${esc(entry.imageAlt || entry.title || "Ảnh minh họa")}" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ""}${section("Giá trị cốt lõi · Core value", entry.coreValue, entry.coreValueEn)}${section("Nội dung chính · Key takeaways", entry.insight || entry.excerpt, entry.insightEn || entry.excerptEn)}${section("Suy ngẫm của mình · Personal reflection", entry.reflection, entry.reflectionEn)}${section("Cách áp dụng · Practical application", entry.application, entry.applicationEn)}${entry.tags?.length ? `<div class="modal-tags">${entry.tags.map((tag) => `<span class="tag">${esc(tag)}</span>`).join("")}</div>` : ""}`;
   $("#modalWrap").classList.add("open");
   $("#modal .modal-close").addEventListener("click", () => $("#modalWrap").classList.remove("open"));
 }
