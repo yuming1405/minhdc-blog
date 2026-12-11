@@ -374,7 +374,7 @@ window.BLOG_DATA = {
         "Năng lượng",
         "Pháp"
       ]
-    }
+    },
     {
       "title": "Nền tảng vận hành trung tâm dữ liệu",
       "image": "assets/hoc-tap/datacenter-fundamentals.svg",
