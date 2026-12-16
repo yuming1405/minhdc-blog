@@ -243,27 +243,6 @@ window.BLOG_DATA = {
       ]
     },
     {
-      "category": "Công việc",
-      "title": "Oracle hoàn tất khuôn viên Stargate tại Abilene với 832 MW tải IT",
-      "image": "https://media.datacenterdynamics.com/media/images/Oracle_xMHUjFo.width-358.jpg",
-      "imageAlt": "Oracle tại GTC, ảnh Sebastian Moss qua Data Center Dynamics",
-      "date": "2026-12-15",
-      "source": "Data Center Dynamics — Oracle completes OpenAI's Abilene Stargate campus in Texas ahead of schedule",
-      "sourceUrl": "https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/",
-      "excerpt": "Oracle cho biết campus đã vận hành với 455.000 GPU GB200 và 832 MW tải IT; tổng công suất quy hoạch của khu vực là 1,2 GW.",
-      "coreValue": "Công suất trung tâm dữ liệu chỉ tạo giá trị khi được cấp điện, lắp đặt thiết bị và bàn giao cho khách hàng.",
-      "insight": "DCD dẫn cuộc họp kết quả kinh doanh của Oracle; 832 MW là tải IT đã đưa vào hoạt động, khác với mức 1,2 GW tổng công suất của campus.",
-      "reflection": "Theo dõi riêng tiến độ xây dựng, cấp điện, lắp GPU, tải IT khả dụng và doanh thu phát sinh.",
-      "application": "Lập dashboard theo các mốc MW đã xây, MW đã cấp điện, MW tải IT sẵn sàng và MW đang được khách hàng sử dụng.",
-      "tags": [
-        "Oracle",
-        "OpenAI",
-        "Stargate",
-        "GPU",
-        "Vận hành"
-      ]
-    },
-    {
       "title": "Blackstone mua bốn tòa nhà trung tâm dữ liệu Amazon ở Mississippi với giá 1,42 tỷ USD",
       "image": "https://media.datacenterdynamics.com/media/images/Google_Maps_Amazon_JAN.width-358.png",
       "imageAlt": "Khuôn viên Amazon JAN tại Mississippi, ảnh bản đồ Google Maps qua DCD",
