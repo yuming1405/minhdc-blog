@@ -33,6 +33,237 @@ window.BLOG_DATA = {
   ],
   "entries": [
     {
+      "category": "Công việc",
+      "title": "Oracle đưa trung tâm dữ liệu Stargate tại Abilene vào vận hành sớm hơn kế hoạch",
+      "image": "https://media.datacenterdynamics.com/media/images/Oracle_xMHUjFo.width-358.jpg",
+      "imageAlt": "Oracle tại sự kiện GTC, ảnh minh họa theo bài của Data Center Dynamics",
+      "date": "2026-12-15",
+      "source": "Data Center Dynamics — Oracle completes OpenAI's Abilene Stargate campus in Texas ahead of schedule",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/",
+      "excerpt": "Oracle cho biết khu Abilene phục vụ OpenAI đã vận hành với 832 MW tải CNTT và 455.000 GPU GB200, sớm hơn kế hoạch.",
+      "coreValue": "Tiến độ đưa điện và GPU vào khai thác nhanh có thể chuyển năng lực trung tâm dữ liệu thành doanh thu sớm hơn.",
+      "insight": "Con số 832 MW là tải CNTT đã vận hành được bài DCD nêu; toàn khuôn viên có tổng công suất dự kiến 1,2 GW, nên không nên đánh đồng hai mức này.",
+      "reflection": "Đo tiến độ bằng công suất đã sẵn sàng phục vụ khách hàng, không chỉ bằng số tòa nhà đã hoàn thành.",
+      "application": "Theo dõi ngày cấp điện, ngày nghiệm thu hạ tầng, lịch giao GPU và mức tải IT thực tế của từng giai đoạn.",
+      "tags": [
+        "AI",
+        "Stargate",
+        "Vận hành",
+        "GPU",
+        "Công suất"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "Telehouse ký PPA 10 năm với RWE cho trung tâm dữ liệu London Docklands",
+      "image": "https://media.datacenterdynamics.com/media/images/Telehouse-West-Two_3.width-358.jpg",
+      "imageAlt": "Phối cảnh Telehouse West Two tại London, ảnh Telehouse qua DCD",
+      "date": "2026-12-15",
+      "source": "Data Center Dynamics — Telehouse Europe signs 10-year PPA with RWE for London Docklands data center",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/telehouse-europe-signs-10-year-ppa-with-rwe-for-london-docklands-data-center/",
+      "excerpt": "Thỏa thuận dự kiến cung cấp 92 GWh điện mỗi năm từ tháng 9/2028 đến hết 2038, đồng thời cấp chứng nhận năng lượng tái tạo tương ứng.",
+      "coreValue": "Hợp đồng mua điện dài hạn giúp nhà vận hành hoạch định nguồn cung và chi phí khi mở rộng công suất.",
+      "insight": "Hai bên chưa công bố tài sản tái tạo cụ thể đứng sau PPA; chứng nhận năng lượng tái tạo không đồng nghĩa điện vật lý luôn đến từ một nguồn duy nhất.",
+      "reflection": "Khi xem xét PPA, cần tách lượng điện, cơ chế giao nhận, chứng nhận xanh và thời điểm bắt đầu hợp đồng.",
+      "application": "Đưa sản lượng theo năm, thời hạn, điểm bắt đầu và cách đối soát chứng nhận vào bảng đánh giá nguồn điện trung tâm dữ liệu.",
+      "tags": [
+        "Điện",
+        "PPA",
+        "Năng lượng tái tạo",
+        "Colocation",
+        "London"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "Cloudflare ký hợp đồng hạ tầng CPU trị giá hơn 8,6 tỷ USD với một công ty AI",
+      "image": "https://media.datacenterdynamics.com/media/images/cloudflare_wave_wall_lisbon.width-358.png",
+      "imageAlt": "Tường trưng bày tại cơ sở Cloudflare, ảnh Cloudflare qua DCD",
+      "date": "2026-12-15",
+      "source": "Data Center Dynamics — Cloudflare secures $8.6bn customer agreement with AI company",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/cloudflare-secures-86bn-customer-agreement-with-ai-company/",
+      "excerpt": "Hợp đồng bảy năm với một công ty AI Mỹ chưa được nêu tên gồm 7,9 tỷ USD cho năng lực tính toán CPU và hơn 750 triệu USD dịch vụ đám mây.",
+      "coreValue": "Nhu cầu AI không chỉ làm tăng GPU; các tác nhân AI cũng cần nhiều năng lực CPU phân tán để chạy dịch vụ và môi trường thực thi.",
+      "insight": "Cloudflare dự kiến triển khai phần lớn hạ tầng từ năm sau trên mạng lưới máy chủ trải rộng hơn 340 thành phố; đây là cam kết cung cấp hạ tầng, không phải công bố xây một campus đơn lẻ.",
+      "reflection": "Không nên chỉ dự báo nhu cầu trung tâm dữ liệu từ số lượng GPU; CPU, mạng lưới và môi trường chạy tác nhân cũng ảnh hưởng đến tải.",
+      "application": "Trong dự báo tải IT, tách nhu cầu huấn luyện GPU khỏi nhu cầu suy luận, CPU, lưu trữ và kết nối.",
+      "tags": [
+        "AI",
+        "CPU",
+        "Cloud",
+        "Hạ tầng phân tán",
+        "Hợp đồng"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "Meeza cho thuê 3,6 MW công suất trung tâm dữ liệu tại Qatar cho hyperscaler",
+      "image": "https://media.datacenterdynamics.com/media/images/meeza_MV6.width-358.png",
+      "imageAlt": "Trung tâm dữ liệu MV6 của Meeza tại Qatar, ảnh Meeza qua DCD",
+      "date": "2026-12-15",
+      "source": "Data Center Dynamics — Qatar’s Meeza signs 3.6MW lease with global hyperscaler",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/qatars-meeza-signs-36mw-lease-with-global-hyperscaler/",
+      "excerpt": "Meeza công bố hợp đồng trị giá 444 triệu QAR (khoảng 121 triệu USD) để cung cấp 3,6 MW công suất đang vận hành cho một hyperscaler toàn cầu.",
+      "coreValue": "Nhu cầu cloud và AI đang chuyển thành hợp đồng thuê công suất vận hành tại các thị trường vùng Vịnh.",
+      "insight": "Khách thuê không được công bố. Bài DCD nói cơ sở sẽ hỗ trợ cloud và AI tại Qatar, nhưng không nêu chính xác site hoặc thời hạn thuê.",
+      "reflection": "Công suất đã vận hành và khách thuê chưa nêu tên cần được phân biệt với dự án đang xây dựng hoặc hợp đồng đã xác định đầy đủ.",
+      "application": "Khi đánh giá nhà cung cấp colocation, đối chiếu MW đã sẵn sàng, giá trị hợp đồng, site, thời hạn và điều khoản mở rộng.",
+      "tags": [
+        "Qatar",
+        "Colocation",
+        "Hyperscale",
+        "AI",
+        "Cho thuê công suất"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "Omantel và Brookfield phát triển trung tâm dữ liệu AI 150 MW tại Salalah",
+      "image": "https://media.datacenterdynamics.com/media/images/GettyImages-513938098.width-358.jpg",
+      "imageAlt": "Ảnh khu vực Salalah, Oman, Getty Images qua Data Center Dynamics",
+      "date": "2026-12-15",
+      "source": "Data Center Dynamics — Omantel partners with Brookfield’s Radiant for 150MW data center in Salalah",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/",
+      "excerpt": "Dự án được dự kiến đầu tư hơn 1,5 tỷ USD; giai đoạn 50 MW đầu tiên nhắm vận hành trong nửa đầu năm 2028.",
+      "coreValue": "Hạ tầng AI quy mô lớn đang kết hợp vốn quốc tế, doanh nghiệp viễn thông và các đối tác năng lượng địa phương.",
+      "insight": "Radiant cho biết thiết kế hướng đến workload huấn luyện và suy luận AI; đây vẫn là kế hoạch phát triển, chưa phải công suất đã vận hành.",
+      "reflection": "Ở thị trường mới, khả năng cấp điện và triển khai theo giai đoạn quyết định tính khả thi hơn con số công suất mục tiêu cuối cùng.",
+      "application": "Theo dõi cấu trúc liên danh, nguồn vốn, mốc 50 MW đầu tiên, năng lực lưới và việc cấp điện trước khi đánh giá lộ trình 150 MW.",
+      "tags": [
+        "AI",
+        "Oman",
+        "Phát triển dự án",
+        "Công suất",
+        "Đầu tư"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "Glesys đưa 4 MW đầu tiên của trung tâm dữ liệu Oulu vào hoạt động",
+      "image": "https://media.datacenterdynamics.com/media/images/glesys_oulu.width-358.png",
+      "imageAlt": "Trung tâm dữ liệu Glesys tại Oulu, ảnh Glesys qua DCD",
+      "date": "2026-12-15",
+      "source": "Data Center Dynamics — Glesys brings first 4MW live at Oulu data center, Finland",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/glesys-brings-first-4mw-live-at-oulu-data-center-finland/",
+      "excerpt": "Giai đoạn đầu 4 MW tại khu đất Nokia cũ đã sẵn sàng phục vụ khách hàng; Glesys có kế hoạch phát triển theo từng giai đoạn với tiềm năng dài hạn đến 300 MW.",
+      "coreValue": "Tái sử dụng công trình và hạ tầng có sẵn có thể rút ngắn thời gian đưa công suất mới vào khai thác.",
+      "insight": "Mức 300 MW là tiềm năng dài hạn của campus chứ không phải công suất hiện hữu; công ty cũng đang tìm cách thu hồi nhiệt dư cho hệ thống sưởi địa phương.",
+      "reflection": "Phân biệt rõ công suất giai đoạn một, công suất đã vận hành và quy mô tối đa được dự tính.",
+      "application": "Khi lập kế hoạch mở rộng, kiểm tra khả năng tái sử dụng nguồn điện, kết nối, công trình và phương án thu hồi nhiệt.",
+      "tags": [
+        "Phần Lan",
+        "Vận hành",
+        "Tái sử dụng hạ tầng",
+        "Thu hồi nhiệt",
+        "Colocation"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "Tokyo Tatemono tham gia dự án trung tâm dữ liệu 50 MW của CapitaLand tại Osaka",
+      "image": "https://media.datacenterdynamics.com/media/images/Tokyo_Tatemono-CapitaLand_Osaka_1_Japan.width-358.png",
+      "imageAlt": "Phối cảnh dự án trung tâm dữ liệu Osaka 01, Tokyo Tatemono và CapitaLand qua DCD",
+      "date": "2026-12-15",
+      "source": "Data Center Dynamics — Tokyo Tatemono joins CapitaLand on Osaka data center development",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/tokyo-tatemono-joins-capitaland-on-osaka-data-center-development/",
+      "excerpt": "Dự án tại phía bắc Osaka được công bố ở quy mô 50 MW và dự kiến hoàn thành nửa cuối năm 2029.",
+      "coreValue": "Năng lực phát triển bất động sản địa phương kết hợp với chuyên môn đầu tư và vận hành trung tâm dữ liệu khu vực.",
+      "insight": "DCD nêu dự án 50 MW; hồ sơ CapitaLand được bài báo dẫn lại ghi 36 MW tải IT trong chín phòng máy. Hai con số đo các phạm vi khác nhau, cần xác minh khi so sánh.",
+      "reflection": "Đừng mặc định MW của dự án là MW tải IT; cần đọc rõ định nghĩa công suất trong hồ sơ kỹ thuật.",
+      "application": "Trong bảng so sánh dự án, ghi riêng tổng công suất, tải IT, số phòng máy, mật độ rack và mốc hoàn thành.",
+      "tags": [
+        "Nhật Bản",
+        "Osaka",
+        "Xây dựng",
+        "CapitaLand",
+        "Công suất IT"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "CoreWeave huy động khoản vay 4,3 tỷ USD để mua gần 60.000 GPU cho Meta",
+      "image": "https://media.datacenterdynamics.com/media/images/CoreWeave.width-358.jpg",
+      "imageAlt": "Logo CoreWeave tại sự kiện Nvidia GTC, ảnh Sebastian Moss qua DCD",
+      "date": "2026-12-15",
+      "source": "Data Center Dynamics — CoreWeave secures further $4.3 billion credit facility for GPU purchases",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/coreweave-secures-further-43-billion-credit-facility-for-gpu-purchases/",
+      "excerpt": "Khoản vay dùng để mua 59.688 GPU Nvidia GB300 triển khai tại trung tâm dữ liệu ở Dalton, Georgia, phục vụ hợp đồng với Meta.",
+      "coreValue": "Tài trợ hạ tầng AI ngày càng gắn trực tiếp với tài sản tính toán cụ thể và hợp đồng khách hàng dài hạn.",
+      "insight": "Khoản vay có lợi suất hàm ý 7,4%; cấu trúc tài trợ không truy đòi và hợp đồng kiểu take-or-pay giúp bên cho vay liên kết dòng tiền trả nợ với năng lực GPU.",
+      "reflection": "Tăng công suất GPU tạo doanh thu tiềm năng nhưng cũng làm tăng nghĩa vụ vốn, rủi ro giao hàng và mức phụ thuộc vào khách thuê.",
+      "application": "Đánh giá tính bền vững của dự án bằng cách so lịch mua GPU, chi phí vốn, thời hạn hợp đồng, điều khoản thanh toán và khả năng sử dụng lại thiết bị.",
+      "tags": [
+        "GPU",
+        "Tài chính",
+        "CoreWeave",
+        "Meta",
+        "AI"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "Formosa và Fubon hợp tác phát triển trung tâm dữ liệu AI 80 MW tại Đài Loan",
+      "image": "https://media.datacenterdynamics.com/media/images/formosa_plastics.width-358.png",
+      "imageAlt": "Cơ sở Formosa Plastics, ảnh Formosa Plastics qua DCD",
+      "date": "2026-12-15",
+      "source": "Data Center Dynamics — Taiwanese plastics company Formosa partners with Fubon for 80MW data center",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/taiwanese-plastics-company-formosa-partners-with-fubon-for-80mw-data-center/",
+      "excerpt": "Hai bên công bố thỏa thuận hợp tác đầu tư hạ tầng 30 tỷ Đài tệ (khoảng 900 triệu USD) tại nhà máy Longde, dự kiến nguồn điện và nước sẵn sàng cuối năm 2027.",
+      "coreValue": "Khu công nghiệp có thể kết hợp đất, điện đồng phát và hạ tầng nước để phát triển tải tính toán mới.",
+      "insight": "Nguồn điện dư từ nhà máy và hệ thống đồng phát là kế hoạch được công ty nêu; dự án vẫn kết nối lưới và cần kiểm chứng tiến độ cấp điện, nước.",
+      "reflection": "Sẵn có công suất điện danh nghĩa chưa đủ; cần xác nhận nguồn dư thực tế, độ tin cậy, nước làm mát và điều kiện kết nối lưới.",
+      "application": "Khi khảo sát địa điểm, lập cân bằng tải điện theo giờ, nguồn dự phòng, nhu cầu nước và tiến độ tiện ích trước khi chốt quy mô IT.",
+      "tags": [
+        "Đài Loan",
+        "Điện",
+        "Nước",
+        "Đồng phát",
+        "AI"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "Visa chọn vùng Paris làm nơi đặt trung tâm dữ liệu châu Âu mới",
+      "image": "https://media.datacenterdynamics.com/media/images/VisaDebitCards.width-358.jpg",
+      "imageAlt": "Thẻ thanh toán Visa, ảnh Getty Images qua DCD; bài viết nói về hạ tầng xử lý thanh toán châu Âu",
+      "date": "2026-12-15",
+      "source": "Data Center Dynamics — Visa to establish data center in France",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/visa-to-establish-data-center-in-france/",
+      "excerpt": "Cơ sở mới trong một địa điểm hiện hữu tại vùng Greater Paris dự kiến hoạt động vào mùa hè 2028; Visa chưa công bố vị trí cụ thể, quy mô hay công suất.",
+      "coreValue": "Hạ tầng thanh toán đặt gần khách hàng giúp tăng khả năng xử lý trong khu vực và hỗ trợ yêu cầu về độ bền vững dịch vụ.",
+      "insight": "Cơ sở này là một phần trong kế hoạch đầu tư 500 triệu euro của Visa tại châu Âu trong thập kỷ tới; con số đó bao gồm các sáng kiến khác, không chỉ riêng trung tâm dữ liệu.",
+      "reflection": "Tính liên tục dịch vụ tài chính phụ thuộc vào thiết kế dự phòng, phân vùng và khả năng phục hồi giữa các cơ sở.",
+      "application": "Khi thiết kế cho workload thiết yếu, đánh giá độ trễ, dự phòng địa lý, khả năng chuyển vùng và kịch bản phục hồi sau sự cố.",
+      "tags": [
+        "Pháp",
+        "Thanh toán",
+        "Độ sẵn sàng",
+        "Hạ tầng châu Âu",
+        "Phục hồi"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "Oracle hoàn tất khuôn viên Stargate tại Abilene với 832 MW tải IT",
+      "image": "https://media.datacenterdynamics.com/media/images/Oracle_xMHUjFo.width-358.jpg",
+      "imageAlt": "Oracle tại GTC, ảnh Sebastian Moss qua Data Center Dynamics",
+      "date": "2026-12-15",
+      "source": "Data Center Dynamics — Oracle completes OpenAI's Abilene Stargate campus in Texas ahead of schedule",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/",
+      "excerpt": "Oracle cho biết campus đã vận hành với 455.000 GPU GB200 và 832 MW tải IT; tổng công suất quy hoạch của khu vực là 1,2 GW.",
+      "coreValue": "Công suất trung tâm dữ liệu chỉ tạo giá trị khi được cấp điện, lắp đặt thiết bị và bàn giao cho khách hàng.",
+      "insight": "DCD dẫn cuộc họp kết quả kinh doanh của Oracle; 832 MW là tải IT đã đưa vào hoạt động, khác với mức 1,2 GW tổng công suất của campus.",
+      "reflection": "Theo dõi riêng tiến độ xây dựng, cấp điện, lắp GPU, tải IT khả dụng và doanh thu phát sinh.",
+      "application": "Lập dashboard theo các mốc MW đã xây, MW đã cấp điện, MW tải IT sẵn sàng và MW đang được khách hàng sử dụng.",
+      "tags": [
+        "Oracle",
+        "OpenAI",
+        "Stargate",
+        "GPU",
+        "Vận hành"
+      ]
+    },
+    {
       "title": "Blackstone mua bốn tòa nhà trung tâm dữ liệu Amazon ở Mississippi với giá 1,42 tỷ USD",
       "image": "https://media.datacenterdynamics.com/media/images/Google_Maps_Amazon_JAN.width-358.png",
       "imageAlt": "Khuôn viên Amazon JAN tại Mississippi, ảnh bản đồ Google Maps qua DCD",
@@ -48,7 +279,8 @@ window.BLOG_DATA = {
         "Hyperscale",
         "Đầu tư",
         "PUE"
-      ]
+      ],
+      "category": "Công việc"
     },
     {
       "title": "Nscale bác bỏ thông tin bán khu trung tâm dữ liệu Monarch",
@@ -66,7 +298,8 @@ window.BLOG_DATA = {
         "Data center",
         "Nscale",
         "Tài chính"
-      ]
+      ],
+      "category": "Công việc"
     },
     {
       "title": "Thượng nghị sĩ Mỹ đề xuất tạm hoãn một năm các trung tâm dữ liệu AI",
@@ -85,7 +318,8 @@ window.BLOG_DATA = {
         "Điện",
         "Nước",
         "Cộng đồng"
-      ]
+      ],
+      "category": "Công việc"
     },
     {
       "title": "Equinix khởi công trung tâm dữ liệu mới tại Thổ Nhĩ Kỳ, bổ sung 24 MW",
@@ -103,7 +337,8 @@ window.BLOG_DATA = {
         "Equinix",
         "Thổ Nhĩ Kỳ",
         "Kết nối"
-      ]
+      ],
+      "category": "Công việc"
     },
     {
       "title": "Soluna và Applied Digital hoàn tất liên doanh dự án trung tâm dữ liệu Dorothy 3",
@@ -121,7 +356,8 @@ window.BLOG_DATA = {
         "Data center",
         "Liên doanh",
         "Năng lượng"
-      ]
+      ],
+      "category": "Công việc"
     },
     {
       "title": "Stack và OpenAI xem xét xây trung tâm dữ liệu tại Watford, Anh",
@@ -139,7 +375,8 @@ window.BLOG_DATA = {
         "OpenAI",
         "Điện lưới",
         "Anh"
-      ]
+      ],
+      "category": "Công việc"
     },
     {
       "title": "Texas duyệt thỏa thuận AWS lấy tới 1,2 GW điện hạt nhân cho trung tâm dữ liệu",
@@ -157,7 +394,8 @@ window.BLOG_DATA = {
         "Điện hạt nhân",
         "AWS",
         "Data center"
-      ]
+      ],
+      "category": "Công việc"
     },
     {
       "title": "GreenOak được cho là mua khu đất phát triển trung tâm dữ liệu 90 MW tại London",
@@ -175,7 +413,8 @@ window.BLOG_DATA = {
         "London",
         "Đầu tư",
         "Quy hoạch"
-      ]
+      ],
+      "category": "Công việc"
     },
     {
       "title": "EverWind chọn Hypertec xây giai đoạn đầu trung tâm dữ liệu Point Tupper",
@@ -193,7 +432,8 @@ window.BLOG_DATA = {
         "Data center",
         "Làm mát chất lỏng",
         "Canada"
-      ]
+      ],
+      "category": "Công việc"
     },
     {
       "title": "Shanghai Electric phát triển giải pháp máy biến áp bán dẫn cho trung tâm dữ liệu AI",
@@ -211,7 +451,8 @@ window.BLOG_DATA = {
         "Điện",
         "Máy biến áp",
         "SST"
-      ]
+      ],
+      "category": "Công việc"
     },
     {
       "title": "The Undercover Economist",
