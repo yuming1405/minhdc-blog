@@ -33,6 +33,206 @@ window.BLOG_DATA = {
   ],
   "entries": [
     {
+      "title": "The Wealth of Nations — Adam Smith",
+      "image": "https://covers.openlibrary.org/b/isbn/9780140436150-L.jpg",
+      "imageAlt": "Ảnh bìa The Wealth of Nations — Adam Smith — ISBN 9780140436150",
+      "coreValue": "Phân công lao động, cạnh tranh và trao đổi có thể tạo ra thịnh vượng, nhưng kết quả phụ thuộc vào thể chế, luật lệ và giới hạn quyền lực thị trường.",
+      "category": "Sách",
+      "date": "2026-12-17",
+      "source": "Penguin Random House — The Wealth of Nations",
+      "sourceUrl": "https://www.penguinrandomhouse.com/books/260705/the-wealth-of-nations-by-adam-smith/",
+      "excerpt": "Tác phẩm kinh điển đặt nền móng cho kinh tế học chính trị, lý giải cách chuyên môn hóa, trao đổi và thị trường vận hành; đồng thời bàn về vai trò của nhà nước, thuế và thương mại.",
+      "insight": "Không nên giản lược Smith thành khẩu hiệu “thị trường tự điều chỉnh”. Ông phân tích cả năng suất lẫn những rủi ro như độc quyền, lợi ích nhóm và chính sách thiếu công bằng.",
+      "reflection": "",
+      "application": "Khi phân tích một ngành, hãy lần theo chuỗi phân công lao động, động lực lợi nhuận, cạnh tranh và quy định; xem bên nào được lợi và ai chịu chi phí.",
+      "tags": [
+        "Kinh tế học",
+        "Thị trường",
+        "Thể chế",
+        "Kinh điển"
+      ]
+    },
+    {
+      "title": "Capital in the Twenty-First Century — Thomas Piketty",
+      "image": "https://covers.openlibrary.org/b/isbn/9780674430006-L.jpg",
+      "imageAlt": "Ảnh bìa Capital in the Twenty-First Century — Thomas Piketty — ISBN 9780674430006",
+      "coreValue": "Phân phối tài sản và thu nhập là vấn đề kinh tế lẫn chính trị; dữ liệu lịch sử dài hạn giúp nhìn rõ cách bất bình đẳng hình thành và thay đổi.",
+      "category": "Sách",
+      "date": "2026-12-17",
+      "source": "Harvard University Press — Capital in the Twenty-First Century",
+      "sourceUrl": "https://www.hup.harvard.edu/books/9780674430006",
+      "excerpt": "Thomas Piketty tổng hợp dữ liệu lịch sử về nhiều quốc gia để khảo sát tích lũy vốn, tăng trưởng và bất bình đẳng, đồng thời đặt câu hỏi về hệ quả xã hội của sự tập trung tài sản.",
+      "insight": "Luận điểm và dự báo của sách đã tạo ra nhiều tranh luận học thuật. Nên đọc cùng dữ liệu cập nhật và các phản biện, thay vì xem một công thức là quy luật bất biến.",
+      "reflection": "",
+      "application": "Đọc một báo cáo kinh tế, hãy tách thu nhập từ lao động khỏi lợi tức tài sản; theo dõi phân phối theo nhóm và xem chính sách thuế, giáo dục, nhà ở tác động ra sao.",
+      "tags": [
+        "Bất bình đẳng",
+        "Tài sản",
+        "Kinh tế chính trị",
+        "Dữ liệu"
+      ]
+    },
+    {
+      "title": "The Great Transformation — Karl Polanyi",
+      "image": "https://covers.openlibrary.org/b/isbn/9780807018828-L.jpg",
+      "imageAlt": "Ảnh bìa The Great Transformation — Karl Polanyi — ISBN 9780807018828",
+      "coreValue": "Thị trường luôn được định hình bởi luật pháp, quyền lực và chuẩn mực xã hội; khi biến động thị trường gây tổn thương, xã hội thường đòi hỏi cơ chế bảo vệ.",
+      "category": "Sách",
+      "date": "2026-12-17",
+      "source": "Beacon Press — The Great Transformation",
+      "sourceUrl": "https://www.penguinrandomhouse.com/books/206182/the-great-transformation-by-karl-polanyi/",
+      "excerpt": "Karl Polanyi kể lại sự hình thành của nền kinh tế thị trường hiện đại và phân tích những hệ quả xã hội, chính trị khi lao động, đất đai và tiền tệ bị đối xử như hàng hóa thông thường.",
+      "insight": "Đây là một cách diễn giải lịch sử có ảnh hưởng, không phải tiếng nói duy nhất. Điểm hữu ích là nhìn thị trường như một thiết chế được tạo dựng bằng quyết định chính trị.",
+      "reflection": "",
+      "application": "Với một chính sách mới, hãy hỏi thị trường nào đang được tạo ra, luật lệ nào nâng đỡ nó, nhóm nào hưởng lợi và xã hội cần cơ chế bảo vệ nào.",
+      "tags": [
+        "Kinh tế chính trị",
+        "Thị trường",
+        "Xã hội",
+        "Lịch sử"
+      ]
+    },
+    {
+      "title": "The Ascent of Money — Niall Ferguson",
+      "image": "https://covers.openlibrary.org/b/isbn/9780141990262-L.jpg",
+      "imageAlt": "Ảnh bìa The Ascent of Money — Niall Ferguson — ISBN 9780141990262",
+      "coreValue": "Tiền tệ, tín dụng, trái phiếu, bảo hiểm và thị trường vốn là những thiết chế lịch sử giúp xã hội chuyển rủi ro và tài trợ cho hoạt động kinh tế.",
+      "category": "Sách",
+      "date": "2026-12-17",
+      "source": "Penguin Books — The Ascent of Money",
+      "sourceUrl": "https://www.penguin.co.uk/books/178638/the-ascent-of-money-by-niall-ferguson/9780141990262",
+      "excerpt": "Một hành trình lịch sử qua tiền, ngân hàng, tín dụng, trái phiếu, bảo hiểm và các thị trường tài chính, giải thích cách chúng góp phần định hình quyền lực và phát triển.",
+      "insight": "Sách mở ra bức tranh rộng và dễ đọc; các khủng hoảng cụ thể nên được đối chiếu thêm với nguồn dữ liệu và cách giải thích khác.",
+      "reflection": "",
+      "application": "Khi nghe một tin về lãi suất hay nợ công, hãy xác định ai là người cho vay, người đi vay, rủi ro được chuyển cho ai và điều gì xảy ra nếu niềm tin suy giảm.",
+      "tags": [
+        "Tiền tệ",
+        "Tài chính",
+        "Lịch sử",
+        "Ngân hàng"
+      ]
+    },
+    {
+      "title": "Lords of Finance — Liaquat Ahamed",
+      "image": "https://covers.openlibrary.org/b/isbn/9780143116806-L.jpg",
+      "imageAlt": "Ảnh bìa Lords of Finance — Liaquat Ahamed — ISBN 9780143116806",
+      "coreValue": "Quyết định tiền tệ và phối hợp quốc tế có thể khuếch đại hoặc giảm nhẹ khủng hoảng; lựa chọn của ngân hàng trung ương để lại hệ quả sâu rộng cho đời sống.",
+      "category": "Sách",
+      "date": "2026-12-17",
+      "source": "Penguin Random House — Lords of Finance",
+      "sourceUrl": "https://www.penguinrandomhouse.com/books/297027/lords-of-finance-by-liaquat-ahamed/9780143116806/",
+      "excerpt": "Liaquat Ahamed tái hiện các quyết định của những nhà hoạch định tiền tệ hàng đầu trong giai đoạn giữa hai cuộc thế chiến và cách chúng liên quan đến Đại suy thoái.",
+      "insight": "Câu chuyện nhắc rằng chính sách tiền tệ diễn ra trong bối cảnh chính trị và giới hạn thông tin. Hãy tránh quy toàn bộ một khủng hoảng phức tạp cho một cá nhân hay một quyết định.",
+      "reflection": "",
+      "application": "Khi phân tích suy thoái, lập dòng thời gian gồm lãi suất, tỷ giá, dòng vốn, nợ và phản ứng chính sách; so sánh mục tiêu công bố với tác động thực tế.",
+      "tags": [
+        "Ngân hàng trung ương",
+        "Đại suy thoái",
+        "Tiền tệ",
+        "Lịch sử"
+      ]
+    },
+    {
+      "title": "The Big Short — Michael Lewis",
+      "image": "https://covers.openlibrary.org/b/isbn/9780241956007-L.jpg",
+      "imageAlt": "Ảnh bìa The Big Short — Michael Lewis — ISBN 9780241956007",
+      "coreValue": "Sản phẩm tài chính phức tạp, xung đột lợi ích và đánh giá rủi ro sai lệch có thể che giấu nguy cơ hệ thống ngay cả với người trong cuộc.",
+      "category": "Sách",
+      "date": "2026-12-17",
+      "source": "Penguin Books — The Big Short",
+      "sourceUrl": "https://www.penguin.co.uk/books/175294/the-big-short-by-lewis-michael/9780241956007",
+      "excerpt": "Qua câu chuyện những nhà đầu tư nhận ra rủi ro trong thị trường nhà ở Mỹ, Michael Lewis đưa người đọc vào thế giới chứng khoán hóa, xếp hạng tín nhiệm và các khoản đặt cược tài chính trước khủng hoảng 2008.",
+      "insight": "Tác phẩm kể chuyện hấp dẫn chứ không thay thế giáo trình tài chính hay báo cáo điều tra. Hãy chú ý cách động cơ và cấu trúc thị trường ảnh hưởng đến hành vi.",
+      "reflection": "",
+      "application": "Khi đánh giá một sản phẩm đầu tư, vẽ chuỗi ai tạo, đóng gói, xếp hạng, bán và gánh rủi ro; kiểm tra giả định nào sẽ khiến toàn bộ chuỗi thất bại.",
+      "tags": [
+        "Tài chính",
+        "Khủng hoảng 2008",
+        "Rủi ro",
+        "Động cơ"
+      ]
+    },
+    {
+      "title": "The Road to Serfdom — F. A. Hayek",
+      "image": "https://covers.openlibrary.org/b/isbn/9780226320557-L.jpg",
+      "imageAlt": "Ảnh bìa The Road to Serfdom — F. A. Hayek — ISBN 9780226320557",
+      "coreValue": "Hayek cảnh báo rằng kế hoạch hóa tập trung có thể làm suy yếu tự do chính trị khi quyền quyết định kinh tế tập trung quá mức.",
+      "category": "Sách",
+      "date": "2026-12-17",
+      "source": "University of Chicago Press — The Road to Serfdom",
+      "sourceUrl": "https://press.uchicago.edu/ucp/books/book/chicago/R/bo4138549.html",
+      "excerpt": "Tác phẩm lập luận về mối liên hệ giữa quyền lực kinh tế tập trung, kế hoạch hóa và tự do cá nhân, đồng thời trình bày quan điểm tự do kinh tế của Hayek trong bối cảnh thời chiến.",
+      "insight": "Đây là một lập luận chính trị có lập trường rõ ràng, không phải kết luận trung lập hay mô tả mọi chính sách công. Nên đọc đối chiếu với các quan điểm ủng hộ điều tiết và phúc lợi xã hội.",
+      "reflection": "",
+      "application": "Khi xem xét chính sách nhà nước, cân nhắc đồng thời mục tiêu, hiệu quả, quyền tự do, cơ chế kiểm soát quyền lực và các lựa chọn thay thế ít tập trung hơn.",
+      "tags": [
+        "Chính trị",
+        "Tự do kinh tế",
+        "Nhà nước",
+        "Tranh luận"
+      ]
+    },
+    {
+      "title": "The Dictator’s Handbook — Bruce Bueno de Mesquita & Alastair Smith",
+      "image": "https://covers.openlibrary.org/b/isbn/9781541701366-L.jpg",
+      "imageAlt": "Ảnh bìa The Dictator’s Handbook — Bruce Bueno de Mesquita & Alastair Smith — ISBN 9781541701366",
+      "coreValue": "Để hiểu quyền lực, hãy xem nhà lãnh đạo cần sự ủng hộ của nhóm nào, nguồn lực được phân bổ ra sao và động cơ duy trì liên minh là gì.",
+      "category": "Sách",
+      "date": "2026-12-17",
+      "source": "PublicAffairs — The Dictator’s Handbook",
+      "sourceUrl": "https://www.hachettebookgroup.com/titles/bruce-bueno-de-mesquita/the-dictators-handbook/9781541701366/",
+      "excerpt": "Hai tác giả dùng lý thuyết lựa chọn chính trị để giải thích vì sao quy mô nhóm ủng hộ thiết yếu có thể định hình cách nhà lãnh đạo phân phối lợi ích và cung cấp dịch vụ công.",
+      "insight": "Khung phân tích này giúp đặt câu hỏi về động cơ, nhưng không giải thích trọn vẹn mọi chế độ hay hành vi chính trị. Cần kết hợp lịch sử, văn hóa và bối cảnh thể chế.",
+      "reflection": "",
+      "application": "Khi đọc một quyết định chính trị, xác định nhóm cử tri hoặc đồng minh then chốt, lợi ích họ nhận được, nguồn lực dùng để duy trì ủng hộ và người bị bỏ lại.",
+      "tags": [
+        "Chính trị",
+        "Quyền lực",
+        "Thể chế",
+        "Động cơ"
+      ]
+    },
+    {
+      "title": "The Origins of Political Order — Francis Fukuyama",
+      "image": "https://covers.openlibrary.org/b/isbn/9781429958936-L.jpg",
+      "imageAlt": "Ảnh bìa The Origins of Political Order — Francis Fukuyama — ISBN 9781429958936",
+      "coreValue": "Một trật tự chính trị ổn định cần hiểu mối quan hệ giữa năng lực nhà nước, pháp quyền và trách nhiệm giải trình; các yếu tố này có thể phát triển không đồng đều.",
+      "category": "Sách",
+      "date": "2026-12-17",
+      "source": "Farrar, Straus and Giroux — The Origins of Political Order",
+      "sourceUrl": "https://us.macmillan.com/books/9781429958936/theoriginsofpoliticalorder/",
+      "excerpt": "Francis Fukuyama khảo sát lịch sử hình thành nhà nước, pháp quyền và trách nhiệm giải trình từ xã hội sơ khai đến trước Cách mạng Pháp, bằng cách so sánh nhiều nền văn minh.",
+      "insight": "Đây là tổng hợp lớn và có những diễn giải gây tranh luận. Giá trị của sách nằm ở việc so sánh nhiều con đường hình thành thể chế thay vì giả định một mô hình áp dụng cho mọi nơi.",
+      "reflection": "",
+      "application": "Đánh giá thể chế bằng ba câu hỏi: nhà nước có năng lực thực thi không, luật có ràng buộc người cầm quyền không, và người dân có cơ chế buộc chính quyền giải trình không?",
+      "tags": [
+        "Chính trị",
+        "Thể chế",
+        "Pháp quyền",
+        "Lịch sử"
+      ]
+    },
+    {
+      "title": "The Price of Peace — Zachary D. Carter",
+      "image": "https://covers.openlibrary.org/b/isbn/9780525509059-L.jpg",
+      "imageAlt": "Ảnh bìa The Price of Peace — Zachary D. Carter — ISBN 9780525509059",
+      "coreValue": "Ý tưởng kinh tế gắn với lựa chọn xã hội về việc làm, ổn định, dân chủ và phân phối; hiểu lịch sử tư tưởng giúp đọc chính sách trong bối cảnh rộng hơn.",
+      "category": "Sách",
+      "date": "2026-12-17",
+      "source": "Penguin Random House — The Price of Peace",
+      "sourceUrl": "https://www.penguinrandomhouse.com/books/563378/the-price-of-peace-by-zachary-d-carter/9780525509059/",
+      "excerpt": "Tiểu sử trí tuệ John Maynard Keynes qua các biến động chính trị và kinh tế thế kỷ XX, trình bày cách tiền tệ, việc làm, chiến tranh và dân chủ định hình tư tưởng của ông.",
+      "insight": "Đây là tiểu sử và lịch sử tư tưởng, không phải cẩm nang chính sách hiện hành. Keynesianism có nhiều cách diễn giải và cần được đánh giá theo bối cảnh từng thời kỳ.",
+      "reflection": "",
+      "application": "Khi đọc đề xuất kích thích hay thắt chặt kinh tế, xem xét mục tiêu việc làm, lạm phát, ngân sách, thời điểm triển khai và các hệ quả phân phối.",
+      "tags": [
+        "Keynes",
+        "Tiền tệ",
+        "Dân chủ",
+        "Chính sách kinh tế"
+      ]
+    },
+    {
       "category": "Công việc",
       "title": "AWS và Singapore ký biên bản ghi nhớ về 100 MW công suất trung tâm dữ liệu",
       "image": "https://media.datacenterdynamics.com/media/images/9487be59-de14-46b8-aedc-346094838fbc.width-358.png",
