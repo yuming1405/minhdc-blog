@@ -34,6 +34,216 @@ window.BLOG_DATA = {
   "entries": [
     {
       "category": "Công việc",
+      "title": "AWS và Singapore ký biên bản ghi nhớ về 100 MW công suất trung tâm dữ liệu",
+      "image": "https://media.datacenterdynamics.com/media/images/9487be59-de14-46b8-aedc-346094838fbc.width-358.png",
+      "imageAlt": "Đại diện Cơ quan Phát triển Kinh tế Singapore, ảnh EDB qua Data Center Dynamics",
+      "date": "2026-12-16",
+      "source": "Data Center Dynamics — AWS signs agreement to establish 100MW of data center capacity in Singapore",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/aws-signs-agreement-to-establish-100mw-of-data-center-capacity-in-singapore/",
+      "excerpt": "AWS và EDB ký biên bản ghi nhớ không ràng buộc để phát triển thêm 100 MW công suất trung tâm dữ liệu tại Singapore, phục vụ cloud và AI.",
+      "coreValue": "Nhu cầu AI đang thúc đẩy các thỏa thuận mở rộng hạ tầng tại những trung tâm số quan trọng ở châu Á.",
+      "insight": "Đây là MoU chưa ràng buộc, không phải công suất đã được cấp phép hay đưa vào vận hành. Bài viết cũng lưu ý chưa rõ cách AWS triển khai thêm công suất trong cơ chế phân bổ hiện hành của Singapore.",
+      "reflection": "Một cam kết đầu tư cần được theo dõi qua các bước: thỏa thuận, phê duyệt, nguồn điện, xây dựng và vận hành.",
+      "application": "Khi cập nhật pipeline thị trường, đánh dấu trạng thái MoU và chỉ ghi nhận công suất khả dụng sau khi có xác nhận tiến độ và điện.",
+      "tags": [
+        "AWS",
+        "Singapore",
+        "AI",
+        "Công suất",
+        "Quy hoạch"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "Anthropic thuê độc quyền trung tâm dữ liệu 55 MW tại Sydney trong 15 năm",
+      "image": "https://media.datacenterdynamics.com/media/images/IC3_Super_West_Macquarie_Park_Data_Centre_Camp.width-358.jpg",
+      "imageAlt": "Khuôn viên IC3 SuperWest của Macquarie tại Sydney, ảnh Macquarie qua DCD",
+      "date": "2026-12-16",
+      "source": "Data Center Dynamics — Anthropic signs 15-year lease for Macquarie data center in Sydney, Australia",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/anthropic-signs-15-year-lease-for-macaquire-data-center-in-sydney-australia/",
+      "excerpt": "Anthropic trở thành khách thuê duy nhất của IC3 SuperWest với công suất 55 MW, thời hạn ban đầu 15 năm và quyền gia hạn.",
+      "coreValue": "Khách thuê AI lớn ký hợp đồng dài hạn có thể tạo cơ sở tài chính cho nhà phát triển hoàn thiện campus nhiều giai đoạn.",
+      "insight": "DCD dẫn Reuters và thông tin Macquarie; cơ sở đang được triển khai theo ba giai đoạn, với 19 MW đầu tiên đang được lắp đặt. 55 MW là tổng công suất cơ sở.",
+      "reflection": "Hợp đồng thuê dài hạn giảm rủi ro tiêu thụ công suất nhưng tiến độ cấp điện và bàn giao từng giai đoạn vẫn quan trọng.",
+      "application": "Đánh giá hợp đồng bằng công suất cam kết, kỳ hạn, quyền gia hạn, lịch bàn giao, bảo lãnh thanh toán và mốc điện sẵn sàng.",
+      "tags": [
+        "Anthropic",
+        "Sydney",
+        "Colocation",
+        "Hợp đồng thuê",
+        "AI"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "UpCloud cam kết đầu tư 45 triệu euro vào năng lực cloud tại Thụy Điển",
+      "image": "https://media.datacenterdynamics.com/media/images/Upcloud_Logo-Purple.width-358.png",
+      "imageAlt": "Logo UpCloud theo ảnh trong bài Data Center Dynamics; bài viết nói về cơ sở Piteå",
+      "date": "2026-12-16",
+      "source": "Data Center Dynamics — UpCloud pledges €45m investment in Swedish cloud capacity",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/upcloud-pledges-45m-investment-in-swedish-cloud-capacity/",
+      "excerpt": "UpCloud mở địa điểm tại trung tâm dữ liệu Kolo ở Piteå; công ty cho biết gần bán hết GPU của đợt đầu và sẽ bổ sung lô tiếp theo trước cuối năm.",
+      "coreValue": "Năng lực GPU mới đang được hấp thụ nhanh, trong khi vị trí Bắc Âu có lợi thế thủy điện và làm mát tự nhiên.",
+      "insight": "Bài viết cho biết Piteå dùng thủy điện và free-air cooling tối đa 65% thời gian theo UpCloud. Stockholm dự kiến mở vào tháng 1/2027 và có kế hoạch cấp nhiệt dư cho mạng sưởi.",
+      "reflection": "Công suất compute, nguồn điện và cách tận dụng nhiệt có thể cùng tạo lợi thế cho từng vùng đặt máy chủ.",
+      "application": "Khi so sánh vùng cloud, theo dõi tỷ lệ lấp đầy GPU, nguồn điện, số giờ free cooling và khả năng thu hồi nhiệt.",
+      "tags": [
+        "UpCloud",
+        "Thụy Điển",
+        "GPU",
+        "Free cooling",
+        "Nhiệt dư"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "Nebius triển khai kết nối đa terabit cho campus AI tại Newport, Anh",
+      "image": "https://media.datacenterdynamics.com/media/images/Photo_17-03-2026_15_07_42.width-358.jpg",
+      "imageAlt": "Ảnh nhận diện Nebius trong bài Data Center Dynamics, không phải ảnh campus Newport",
+      "date": "2026-12-16",
+      "source": "Data Center Dynamics — Nebius taps Neos Networks for multi-terabit connectivity to support UK AI expansion",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/nebius-taps-neos-networks-for-multi-terabit-connectivity-to-support-uk-ai-expansion/",
+      "excerpt": "Neos Networks triển khai nhiều tuyến bước sóng quang 400 Gbps và kết nối internet chuyên dụng giữa campus Newport của Vantage với các điểm hiện diện ở Slough và London Docklands.",
+      "coreValue": "Cụm AI cần mạng có dung lượng lớn và tuyến dự phòng để kết nối cơ sở tính toán với các điểm mạng trọng yếu.",
+      "insight": "Hai tuyến đa dạng cung cấp năng lực đa terabit; phương án dark fiber đường dài có thể được bổ sung khi nhu cầu mạng tăng.",
+      "reflection": "Tổng công suất IT không đủ mô tả khả năng phục vụ AI nếu băng thông, độ trễ và tuyến dự phòng là nút thắt.",
+      "application": "Trong thiết kế kết nối, ghi rõ băng thông mỗi tuyến, tuyến vật lý đa dạng, điểm hiện diện và lộ trình mở rộng.",
+      "tags": [
+        "Nebius",
+        "Kết nối",
+        "Cáp quang",
+        "AI",
+        "Anh"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "DOE Mỹ cấp 19,1 triệu USD cho công nghệ AI rút ngắn thời gian kết nối lưới điện",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/High_voltage_transmission_towers_and_lines.jpg/1280px-High_voltage_transmission_towers_and_lines.jpg",
+      "imageAlt": "Đường dây truyền tải cao áp tại Oregon, ảnh Stefan Andrej Shambora qua Wikimedia Commons, CC BY 2.0; ảnh chủ đề, không phải dự án nhận tài trợ",
+      "date": "2026-12-16",
+      "source": "Data Center Dynamics — US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies/",
+      "excerpt": "Văn phòng Điện lực thuộc DOE cấp 19,1 triệu USD cho bốn đơn vị phát triển công cụ phát hiện lỗi hồ sơ và tăng tốc quy trình đấu nối nguồn điện.",
+      "coreValue": "Số hóa quy trình đấu nối có thể giảm thời gian chờ cấp điện cho các nguồn phát mới và phụ tải lớn như trung tâm dữ liệu.",
+      "insight": "GridCARE, Tapestry, GridStrong và NYU nhận các khoản tài trợ. Một số kết quả về MW được giải phóng và tốc độ xử lý là tuyên bố của doanh nghiệp, chưa phải kết quả phổ quát.",
+      "reflection": "Nút thắt điện có thể nằm ở quy trình và dữ liệu lưới, không chỉ ở thiếu nhà máy phát.",
+      "application": "Theo dõi thời gian xử lý hồ sơ, lỗi bị trả lại, năng lực lưới theo vị trí và tỷ lệ công suất thực sự được giải phóng.",
+      "tags": [
+        "Điện",
+        "Lưới điện",
+        "DOE",
+        "AI",
+        "Đấu nối"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "Neuralwatt gọi vốn 7 triệu USD cho phần mềm tối ưu điện năng GPU",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg/1280px-Datacenter_Server_Racks_%2822370909788%29.jpg",
+      "imageAlt": "Tủ máy chủ trung tâm dữ liệu, ảnh Carl Lender qua Wikimedia Commons, CC BY 2.0; ảnh minh họa chủ đề",
+      "date": "2026-12-16",
+      "source": "Data Center Dynamics — GPU power management start-up Neuralwatt raises $7m in seed funding",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/gpu-power-management-start-up-neuralwatt-raises-7m-in-seed-funding/",
+      "excerpt": "Startup Neuralwatt huy động 7 triệu USD để triển khai phần mềm theo dõi điện năng theo workload và điều chỉnh công suất GPU.",
+      "coreValue": "Tối ưu cách dùng điện bên trong giới hạn công suất đã cấp có thể tạo thêm năng lực tính toán mà chưa cần mở rộng nguồn điện.",
+      "insight": "Neuralwatt tuyên bố hệ thống điều khiển GPU mỗi 100 mili giây và trong một pilot giảm 23,3% điện máy chủ trong khi đáp ứng mục tiêu tốc độ; đây là kết quả do công ty công bố.",
+      "reflection": "Phần mềm có thể cải thiện hiệu suất, nhưng cần đo cả chất lượng dịch vụ và tính lặp lại trong môi trường sản xuất.",
+      "application": "Thử nghiệm trên một cụm nhỏ, đo kWh theo workload, hiệu năng, độ trễ, nhiệt độ và mức duy trì SLA trước khi nhân rộng.",
+      "tags": [
+        "GPU",
+        "Hiệu suất điện",
+        "Phần mềm",
+        "AI",
+        "Vận hành"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "TeraWulf huy động 5,25 tỷ USD cho campus AI 480 MW có Anthropic làm khách thuê",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg/1280px-Datacenter_Server_Racks_%2822370909788%29.jpg",
+      "imageAlt": "Tủ máy chủ trung tâm dữ liệu, ảnh Carl Lender qua Wikimedia Commons, CC BY 2.0; ảnh minh họa, không phải cơ sở TeraWulf",
+      "date": "2026-12-16",
+      "source": "Data Center Dynamics — Anthropic to subsidize interest on $5.25bn TeraWulf loan for Kentucky AI campus",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/anthropic-to-subsidize-interest-on-525bn-terawulf-loan-for-kentucky-ai-campus/",
+      "excerpt": "TeraWulf chào bán trái phiếu có bảo đảm 5,25 tỷ USD để phát triển campus Justified tại Kentucky; dự án 480 MW có hợp đồng thuê 20 năm với Anthropic.",
+      "coreValue": "Tài trợ cho campus AI quy mô lớn dựa nhiều vào hợp đồng thuê và bảo lãnh, giúp giảm rủi ro cho bên cho vay.",
+      "insight": "DCD cho biết thông tin Anthropic gánh phần lãi trên 8,6% dựa trên báo cáo được dẫn lại, không có trong thông cáo của TeraWulf. Campus dự kiến hoạt động năm 2027.",
+      "reflection": "Vốn vay lớn gắn với một khách thuê tạo sự chắc chắn dòng tiền nhưng cũng tập trung rủi ro vào tiến độ và khả năng thực hiện hợp đồng.",
+      "application": "Theo dõi lãi suất, bảo lãnh, điều khoản thuê, nguồn vốn chủ sở hữu, mốc xây dựng và rủi ro tập trung khách hàng.",
+      "tags": [
+        "TeraWulf",
+        "Anthropic",
+        "Tài chính",
+        "Campus AI",
+        "Kentucky"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "Perimeter Compute gọi vốn 41 triệu USD để triển khai các cụm inference trong tòa nhà hiện hữu",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg/1280px-Datacenter_Server_Racks_%2822370909788%29.jpg",
+      "imageAlt": "Tủ máy chủ trung tâm dữ liệu, ảnh Carl Lender qua Wikimedia Commons, CC BY 2.0; ảnh minh họa hạ tầng inference phân tán",
+      "date": "2026-12-16",
+      "source": "Data Center Dynamics — Edge AI provider Perimeter Compute raises $41m in initial seed funding",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/edge-ai-provider-perimeter-compute-raises-41m-in-initial-seed-funding/",
+      "excerpt": "Perimeter Compute gọi vốn seed 41 triệu USD để triển khai các inference hub trong tòa nhà thương mại có diện tích và công suất điện còn dư.",
+      "coreValue": "Tái sử dụng mặt bằng và nguồn điện hiện có là một hướng bổ sung cho xây campus mới khi nhu cầu inference tăng.",
+      "insight": "Mô hình này phụ thuộc vào việc xác minh công suất điện thực dư, khả năng làm mát, tiếng ồn và kết nối tại từng tòa nhà; tuyên bố về hiệu quả vốn hiện do startup và nhà đầu tư đưa ra.",
+      "reflection": "Tốc độ triển khai nhanh chỉ có ý nghĩa nếu hạ tầng cũ đáp ứng yêu cầu vận hành liên tục của máy chủ GPU.",
+      "application": "Trước khi cải tạo tòa nhà, khảo sát nguồn điện dự phòng, tải nhiệt, tải sàn, đường truyền, PUE dự kiến và yêu cầu phân vùng an ninh.",
+      "tags": [
+        "Edge AI",
+        "Inference",
+        "Tái sử dụng tòa nhà",
+        "Điện",
+        "Startup"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "DOE Mỹ dành tối đa 30 triệu USD nghiên cứu pin nhiên liệu carbon rắn",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/SOFC.jpg",
+      "imageAlt": "Ảnh vi cấu trúc các lớp của pin nhiên liệu oxit rắn (SOFC), nguồn công khai qua Wikimedia Commons; minh họa công nghệ, không phải thiết bị chương trình SOLIDD",
+      "date": "2026-12-16",
+      "source": "Data Center Dynamics — US DOE to provide up to $30m in funding to develop solid carbon fuel cell technology",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/us-doe-to-provide-up-to-30m-in-funding-to-develop-solid-carbon-fuel-cell-technology/",
+      "excerpt": "Chương trình ARPA-E SOLIDD cấp tối đa 30 triệu USD để nghiên cứu pin nhiên liệu chuyển carbon rắn thành điện bằng quy trình điện hóa.",
+      "coreValue": "Các nguồn điện tại chỗ dạng mô-đun có thể mở rộng lựa chọn cấp điện cho tải lớn, nhưng công nghệ này vẫn ở giai đoạn nghiên cứu.",
+      "insight": "DOE chưa dành riêng chương trình cho trung tâm dữ liệu; nguồn carbon có thể gồm sinh khối, than và khí tự nhiên, nên lợi ích phát thải phụ thuộc nguồn nhiên liệu và vòng đời.",
+      "reflection": "Nguồn điện ổn định không mặc nhiên là nguồn điện sạch; phải đánh giá hiệu suất và phát thải toàn chuỗi.",
+      "application": "Theo dõi kết quả nghiên cứu về công suất, hiệu suất, nhiên liệu, phát thải và khả năng vận hành song song với lưới trước khi xem xét ứng dụng.",
+      "tags": [
+        "DOE",
+        "Pin nhiên liệu",
+        "Điện tại chỗ",
+        "Năng lượng",
+        "Nghiên cứu"
+      ]
+    },
+    {
+      "category": "Công việc",
+      "title": "STMicroelectronics mua công nghệ laser để cung cấp kết nối quang cho AWS",
+      "image": "https://media.datacenterdynamics.com/media/images/STMicroelectronics_Optical_Interconnects_for_D.width-358.jpg",
+      "imageAlt": "Công nghệ kết nối quang của STMicroelectronics cho trung tâm dữ liệu, ảnh ST qua DCD",
+      "date": "2026-12-16",
+      "source": "Data Center Dynamics — STMicroelectronics acquires laser tech from Almae Technologies to support multibillion-dollar optical interconnect supply deal with AWS",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/stmicrolectronics-acquires-laser-tech-from-almae-technologies-to-support-multibillion-dollar-optical-interconnect-supply-deal-with-aws/",
+      "excerpt": "STMicroelectronics ký thỏa thuận cung cấp laser cho AWS và mua công nghệ laser indium phosphide cùng năng lực sản xuất từ Almae Technologies.",
+      "coreValue": "Kết nối quang và chuỗi cung ứng linh kiện là một phần thiết yếu để mở rộng mạng tốc độ cao bên trong hạ tầng AI.",
+      "insight": "Giá trị chính xác của hợp đồng AWS không được công bố; ST nêu quyền mua cổ phiếu tương đương khoảng 1,5% công ty gắn với các khoản thanh toán mua hàng.",
+      "reflection": "Năng lực truyền tải dữ liệu giữa máy chủ có thể trở thành giới hạn song song với GPU, điện và làm mát.",
+      "application": "Khi lập kế hoạch cụm AI, theo dõi tốc độ kết nối, thế hệ transceiver, độ sẵn có linh kiện và rủi ro chuỗi cung ứng quang tử.",
+      "tags": [
+        "AWS",
+        "STMicroelectronics",
+        "Kết nối quang",
+        "AI",
+        "Chuỗi cung ứng"
+      ]
+    },
+    {
+      "category": "Công việc",
       "title": "Oracle đưa trung tâm dữ liệu Stargate tại Abilene vào vận hành sớm hơn kế hoạch",
       "image": "https://media.datacenterdynamics.com/media/images/Oracle_xMHUjFo.width-358.jpg",
       "imageAlt": "Oracle tại sự kiện GTC, ảnh minh họa theo bài của Data Center Dynamics",
