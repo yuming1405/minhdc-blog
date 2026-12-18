@@ -33,6 +33,215 @@ window.BLOG_DATA = {
   ],
   "entries": [
     {
+      "title": "Nhu cầu điện từ trung tâm dữ liệu có thể gây thêm áp lực lên nguồn nước miền Tây nước Mỹ",
+      "image": "https://npr.brightspotcdn.com/dims4/default/d5b4400/2147483647/strip/true/crop/3000x2072%2B0%2B0/resize/880x608%21/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F98%2F2c%2Fb589cdc04f89a18d8309c012cab0%2Ftric-google-campus-entrance.jpg",
+      "imageAlt": "Trung tâm dữ liệu Google tại Tahoe Reno Industrial Center, Nevada — ảnh KUNR Public Radio",
+      "coreValue": "Đánh giá dấu chân nước của trung tâm dữ liệu cần tính cả nước dùng trực tiếp cho làm mát và nước gián tiếp để phát điện.",
+      "source": "KUNR Public Radio / Mountain West News Bureau — Data centers’ growing electricity demand could strain Western water resources",
+      "sourceUrl": "https://knpr.org/2026-12-17/data-centers-electricity-demand-strain-western-water-new-study",
+      "excerpt": "Phân tích của Desert Research Institute ước tính nhu cầu điện mới của các trung tâm dữ liệu Nevada có thể làm tăng đáng kể nước dùng tại các nhà máy điện. Công nghệ làm mát tiết kiệm nước tại cơ sở không loại bỏ phần nước cần cho nguồn điện.",
+      "insight": "Ước tính đến 2036 dựa trên các dự án được đề xuất và mức tiêu thụ giả định; không phải tất cả dự án chắc chắn được xây. Báo cáo cũng chỉ ra thiếu dữ liệu công khai từ nhà vận hành.",
+      "application": "Trong đánh giá địa điểm, lập hai bảng riêng cho nước làm mát tại cơ sở và nước liên quan đến nguồn điện; ghi rõ nguồn phát, mùa khô và giả định về công suất thực tế.",
+      "tags": [
+        "Nước",
+        "Năng lượng",
+        "Làm mát",
+        "Nevada",
+        "AI"
+      ],
+      "category": "Công việc",
+      "date": "2026-12-17",
+      "reflection": ""
+    },
+    {
+      "title": "Salt Lake City đề xuất giới hạn chặt và có thể cấm trung tâm dữ liệu quy mô lớn",
+      "image": "https://images.axios.com/rY-yYwW6RodMiekLXRy0nS0WpsE%3D/0x0%3A1920x1080/1920x1080/2026/08/12/1786567421704.jpeg?w=3840",
+      "imageAlt": "Minh họa máy chủ trung tâm dữ liệu — Axios",
+      "coreValue": "Quy hoạch, sử dụng nước và khoảng cách tới khu dân cư đang trở thành điều kiện then chốt khi lựa chọn địa điểm xây trung tâm dữ liệu.",
+      "source": "Axios Salt Lake City — Salt Lake City considers banning large data centers",
+      "sourceUrl": "https://www.axios.com/local/salt-lake-city/2026/12/17/slc-proposed-ban-large-data-centers-new-regulations-rules",
+      "excerpt": "Salt Lake City đang xem xét bộ quy tắc có thể cấm cơ sở lớn, giới hạn nước cho cơ sở cỡ trung bình và yêu cầu khoảng cách với khu dân cư. Đây là đề xuất đang lấy ý kiến, chưa phải quy định cuối cùng.",
+      "insight": "Dự thảo gắn quy mô cơ sở với phân vùng đất, hạn mức nước và biện pháp bù đắp môi trường; giấy phép xã hội và quy hoạch địa phương có thể quyết định tiến độ dự án.",
+      "application": "Trước khi chọn địa điểm, lập ma trận yêu cầu địa phương gồm quy hoạch, nước, khoảng cách, tham vấn cộng đồng và thời gian phê duyệt; theo dõi trạng thái từ dự thảo đến văn bản có hiệu lực.",
+      "tags": [
+        "Quy hoạch",
+        "Nước",
+        "Cộng đồng",
+        "Pháp lý",
+        "Data center"
+      ],
+      "category": "Công việc",
+      "date": "2026-12-17",
+      "reflection": ""
+    },
+    {
+      "title": "New Orleans thúc đẩy các bước hạn chế trung tâm dữ liệu hyperscale",
+      "image": "https://images.axios.com/TfdwViPENr8QDW9ILK0pJyYMMVc%3D/0x0%3A4032x2268/1920x1080/2026/12/17/1797530487127.jpeg?w=3840",
+      "imageAlt": "Người dân dự họp Hội đồng thành phố về các hạn chế trung tâm dữ liệu — Chelsea Brasted/Axios",
+      "coreValue": "Sự ủng hộ của cộng đồng và quy trình tham vấn có thể ảnh hưởng trực tiếp đến việc phê duyệt dự án hạ tầng số.",
+      "source": "Axios New Orleans — New Orleans moves hyperscale data center ban forward",
+      "sourceUrl": "https://www.axios.com/local/new-orleans/2026/12/17/data-center-ban-city-council-new-orleans",
+      "excerpt": "Hội đồng thành phố New Orleans đã thông qua bước thúc đẩy các hạn chế đầu tiên với trung tâm dữ liệu, trong đó có đề xuất cấm cơ sở hyperscale và tăng giám sát quy trình cấp phép. Đây chưa phải lệnh cấm đã có hiệu lực.",
+      "insight": "Diễn biến ở Louisiana cho thấy tranh luận địa phương về dự án data center có thể diễn ra song song với kế hoạch mở rộng nguồn điện quy mô lớn để cấp điện cho Meta.",
+      "application": "Khi theo dõi dự án, lập bản đồ các bên liên quan: chính quyền, cư dân, đơn vị điện, nhà phát triển và khách thuê; ghi rõ quyết định nào đã được thông qua và quyết định nào còn chờ.",
+      "tags": [
+        "Chính sách",
+        "Cộng đồng",
+        "Quy hoạch",
+        "Hạ tầng"
+      ],
+      "category": "Công việc",
+      "date": "2026-12-17",
+      "reflection": ""
+    },
+    {
+      "title": "Eaton ra mắt máy biến áp bán dẫn trung thế hướng tới trung tâm dữ liệu AI",
+      "image": "https://media.datacenterdynamics.com/media/images/Eaton_MV_SST_3821b2.width-358.jpg",
+      "imageAlt": "Hệ thống máy biến áp bán dẫn trung thế NeoCore của Eaton — ảnh Eaton qua Data Center Dynamics",
+      "coreValue": "Thiết kế cấp điện mới có thể rút ngắn các bước chuyển đổi điện áp, hỗ trợ tải AI mật độ cao và phản ứng tốt hơn trước biến động lưới.",
+      "source": "Data Center Dynamics — Eaton launches NeoCore medium-voltage solid state transformer system",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/eaton-launches-neocore-medium-voltage-solid-state-transformer-system/",
+      "excerpt": "Eaton công bố thương mại hóa NeoCore SST, hệ thống 2 MW ở cấp điện áp 15 kV, có thể chuyển điện trung thế sang AC hoặc DC điện áp thấp hơn và hỗ trợ cấu hình tủ 800VDC.",
+      "insight": "Đây là công bố của nhà sản xuất; lợi ích hiệu suất, độ tin cậy và khả năng triển khai cần được đánh giá bằng điều kiện vận hành, tương thích thiết bị và chứng nhận tại từng thị trường.",
+      "application": "Khi so sánh sơ đồ cấp điện AI, kiểm tra điện áp đầu vào/ra, số tầng chuyển đổi, khả năng chịu sự cố, tải đỉnh và tương thích UPS, switchgear cùng busway.",
+      "tags": [
+        "Điện",
+        "Máy biến áp",
+        "800VDC",
+        "AI",
+        "Hạ tầng"
+      ],
+      "category": "Công việc",
+      "date": "2026-12-17",
+      "reflection": ""
+    },
+    {
+      "title": "ABB đầu tư 200 triệu USD mở rộng sản xuất thiết bị điện trọng yếu tại châu Âu",
+      "image": "https://media.datacenterdynamics.com/media/images/ABB.width-358.png",
+      "imageAlt": "Nhân viên ABB tại nhà máy Frosinone, Italy — ảnh ABB qua Data Center Dynamics",
+      "coreValue": "Năng lực sản xuất switchgear, UPS và thiết bị bảo vệ là một phần của bài toán mở rộng công suất trung tâm dữ liệu, không chỉ riêng nguồn phát điện.",
+      "source": "Data Center Dynamics — ABB to invest $200m to bolster European production capacity of critical power infrastructure",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/abb-to-invest-200m-to-bolster-european-production-capacity-of-critical-power-infrastructure-including-new-infinitus-dc-portfolio/",
+      "excerpt": "ABB công bố chương trình đầu tư 200 triệu USD để mở rộng năng lực sản xuất thiết bị điện tại châu Âu, gồm máy cắt, switchgear, UPS và các giải pháp DC Infinitus. Một phần vốn dành cho nhà máy tại Frosinone, Italy.",
+      "insight": "Kế hoạch giúp tăng năng lực cung ứng trong tương lai nhưng chưa đồng nghĩa thiết bị đã sẵn có ngay; mốc hoàn thành nhà máy mới được dự kiến vào năm 2028.",
+      "application": "Trong kế hoạch mua sắm dự án, đưa thời gian giao hàng, xuất xứ, phụ tùng thay thế và năng lực sản xuất khu vực vào đánh giá rủi ro chuỗi cung ứng.",
+      "tags": [
+        "Thiết bị điện",
+        "UPS",
+        "Switchgear",
+        "Chuỗi cung ứng",
+        "AI"
+      ],
+      "category": "Công việc",
+      "date": "2026-12-17",
+      "reflection": ""
+    },
+    {
+      "title": "Entergy được duyệt xây 7 nhà máy khí đốt để cấp điện cho campus Hyperion của Meta",
+      "image": "https://media.datacenterdynamics.com/media/images/MetaGroundbreaking_002.width-358.jpg",
+      "imageAlt": "Lễ khởi công dự án Hyperion của Meta — ảnh Entergy Louisiana qua Data Center Dynamics",
+      "coreValue": "Một campus AI nhiều gigawatt có thể kéo theo đầu tư phát điện quy mô rất lớn, đồng thời đặt ra câu hỏi về chi phí, phát thải và phân bổ lợi ích cho khách hàng điện.",
+      "source": "Data Center Dynamics — Entergy Louisiana secures approval for seven natural gas plants to power Meta’s 5GW Hyperion campus",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/",
+      "excerpt": "Ủy ban dịch vụ công Louisiana phê duyệt kế hoạch xây 7 nhà máy khí đốt với tổng công suất dự kiến 5,2 GW để phục vụ campus Hyperion có thể đạt 5 GW. Chi phí xây dựng ước tính 15 tỷ USD.",
+      "insight": "Entergy nói Meta sẽ chịu chi phí và khách hàng khác được hưởng lợi, nhưng các con số này là tuyên bố của công ty và dự án sẽ triển khai theo giai đoạn đến năm 2030.",
+      "application": "Khi đánh giá nguồn điện riêng cho data center, đối chiếu hợp đồng phân bổ chi phí với dự báo tải, phát thải, tiến độ, độ tin cậy và ảnh hưởng lên giá điện của khách hàng khác.",
+      "tags": [
+        "Năng lượng",
+        "Khí đốt",
+        "Meta",
+        "Quy hoạch điện",
+        "AI"
+      ],
+      "category": "Công việc",
+      "date": "2026-12-17",
+      "reflection": ""
+    },
+    {
+      "title": "Loudoun County bác đề xuất trạm biến áp cho campus data center 144 MW của Stack",
+      "image": "https://media.datacenterdynamics.com/media/images/GettyImages-2205412411.width-358.jpg",
+      "imageAlt": "Ảnh toàn cảnh Loudoun County — Getty Images qua Data Center Dynamics",
+      "coreValue": "Trạm biến áp và sự đồng thuận về vị trí có thể trở thành nút thắt cấp phép ngay cả khi khu đất trung tâm dữ liệu đã được chấp thuận có điều kiện.",
+      "source": "Data Center Dynamics — Loudoun County rejects proposed substation for Stack’s planned 144MW data center campus",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/loudoun-county-rejects-proposed-substation-for-stacks-planned-144mw-data-center-campus-in-virginia/",
+      "excerpt": "Hội đồng giám sát Loudoun County bỏ phiếu duy trì quyết định từ chối giấy phép cho trạm biến áp dự kiến phục vụ campus 144 MW của Stack. Lý do được nêu gồm khoảng cách tới nhà ở và tác động cảnh quan; Stack đã kiện để xin phê duyệt.",
+      "insight": "Giấy phép cho cơ sở và giấy phép cho hạ tầng điện có thể đi theo quy trình riêng. Một trong hai bị đình trệ có thể làm chậm toàn bộ dự án.",
+      "application": "Trong tiến độ dự án, quản lý riêng các đầu việc đất đai, trạm biến áp, đấu nối lưới, tham vấn cư dân và kiện tụng; không coi phê duyệt quy hoạch là bảo đảm có điện.",
+      "tags": [
+        "Trạm biến áp",
+        "Cấp phép",
+        "Cộng đồng",
+        "Virginia",
+        "Data center"
+      ],
+      "category": "Công việc",
+      "date": "2026-12-17",
+      "reflection": ""
+    },
+    {
+      "title": "AirTrunk ký thỏa thuận năng lượng tái tạo và pin lưu trữ 650 MW tại Victoria",
+      "image": "https://media.datacenterdynamics.com/media/images/20260421-europeanenergy-solar-farm-lancaster-v.width-358.png",
+      "imageAlt": "Trang trại năng lượng mặt trời tại Victoria — European Energy Australia qua Data Center Dynamics",
+      "coreValue": "Kết hợp điện tái tạo với pin lưu trữ có thể hỗ trợ mục tiêu năng lượng của campus data center, nhưng cần phân biệt chứng chỉ ghép nối điện với nguồn điện cấp trực tiếp theo thời gian thực.",
+      "source": "Data Center Dynamics — AirTrunk signs 650MW renewable and storage deal with European Energy in Victoria",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/airtrunk-signs-650mw-renewable-and-storage-deal-with-european-energy-in-victoria-australia/",
+      "excerpt": "AirTrunk và European Energy Australia hợp tác phát triển hai dự án tại Victoria với 400 MW nguồn tái tạo và 250 MW pin lưu trữ, dự kiến hỗ trợ campus MELC. Thỏa thuận còn tùy đàm phán, phê duyệt và quyết định đầu tư cuối cùng.",
+      "insight": "Theo bài báo, điện và chứng chỉ tái tạo sẽ được hợp đồng hóa để đối ứng tiêu thụ; điều đó không có nghĩa điện từ dự án được cấp thẳng tới campus vào mọi giờ.",
+      "application": "Đánh giá cam kết năng lượng bằng cách phân biệt matching theo năm với cung ứng theo giờ; hỏi về thời gian vận hành, vị trí nguồn, lưu trữ, hợp đồng và phương pháp tính phát thải.",
+      "tags": [
+        "Năng lượng tái tạo",
+        "Pin lưu trữ",
+        "AirTrunk",
+        "Australia",
+        "Net zero"
+      ],
+      "category": "Công việc",
+      "date": "2026-12-17",
+      "reflection": ""
+    },
+    {
+      "title": "Tract và X-energy nghiên cứu khả năng đặt hai tổ hợp SMR 960 MW cho data center",
+      "image": "https://media.datacenterdynamics.com/media/images/xe-100-reactor-highres-2908x2181.width-358.jpg",
+      "imageAlt": "Thiết kế lò phản ứng mô-đun nhỏ Xe-100 — X-energy qua Data Center Dynamics",
+      "coreValue": "Điện hạt nhân mô-đun được xem xét như nguồn điện dài hạn cho campus lớn, nhưng hiện các dự án vẫn ở giai đoạn tìm hiểu cấp phép và phát triển.",
+      "source": "Data Center Dynamics — Tract partners with X-energy to explore two 960MW SMR projects",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/tract-partners-with-x-energy-to-explore-construction-of-two-960mw-smr-projects-to-power-data-centers-in-western-us/",
+      "excerpt": "Tract và X-energy ký thỏa thuận hợp tác để nghiên cứu phát triển tối đa hai dự án nhà máy SMR Xe-100, mỗi dự án có thể đạt 960 MW, tại campus data center ở miền Tây nước Mỹ.",
+      "insight": "Đây là khuôn khổ khám phá và phối hợp cấp phép, chưa phải quyết định xây dựng hay cam kết vận hành. Địa điểm cụ thể, lịch trình, vốn và khách hàng điện chưa được công bố.",
+      "application": "Khi đọc thông báo SMR, phân biệt biên bản hợp tác, phê duyệt địa điểm, cấp phép xây dựng, quyết định đầu tư cuối cùng và ngày vận hành thương mại.",
+      "tags": [
+        "SMR",
+        "Điện hạt nhân",
+        "Nguồn điện",
+        "AI",
+        "Dự án"
+      ],
+      "category": "Công việc",
+      "date": "2026-12-17",
+      "reflection": ""
+    },
+    {
+      "title": "TeraWulf hoàn thành tòa nhà data center 168 MW tại campus Lake Mariner",
+      "image": "https://media.datacenterdynamics.com/media/images/terafulw_cb-4_cb-5_lake_mariner.width-358.png",
+      "imageAlt": "Các tòa nhà CB-4 và CB-5 tại campus Lake Mariner của TeraWulf — ảnh TeraWulf qua Data Center Dynamics",
+      "coreValue": "Thiết kế lặp lại và chuẩn hóa có thể rút ngắn thời gian giao hạ tầng AI quy mô lớn, nhưng vẫn cần theo dõi tiến độ, công suất đã ký hợp đồng và tải thực tế.",
+      "source": "Data Center Dynamics — TeraWulf completes 168MW data center building at New York campus",
+      "sourceUrl": "https://www.datacenterdynamics.com/en/news/terawulf-completes-168mw-data-center-building-at-new-york-campus/",
+      "excerpt": "TeraWulf cho biết tòa CB-4 tại Lake Mariner đã hoàn thành và bàn giao thương mại, gồm bốn phòng máy tổng cộng 168 MW, hỗ trợ tải AI của Anthropic. Công trình được hoàn thành trong khoảng 12 tháng.",
+      "insight": "Con số công suất trong bài là công suất CNTT đã được hợp đồng cho tòa nhà; cần đọc riêng với tổng công suất campus, mức tải sử dụng và ngày bắt đầu doanh thu.",
+      "application": "Theo dõi dự án bằng các mốc có thể kiểm chứng: xây dựng, bàn giao thương mại, điện sẵn sàng, tải khách thuê thực tế và doanh thu hợp đồng; so sánh với kế hoạch ban đầu.",
+      "tags": [
+        "Colocation",
+        "AI",
+        "Xây dựng",
+        "Công suất CNTT",
+        "Anthropic"
+      ],
+      "category": "Công việc",
+      "date": "2026-12-17",
+      "reflection": ""
+    },
+    {
       "title": "The Wealth of Nations — Adam Smith",
       "image": "https://covers.openlibrary.org/b/isbn/9780140436150-L.jpg",
       "imageAlt": "Ảnh bìa The Wealth of Nations — Adam Smith — ISBN 9780140436150",
